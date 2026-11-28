@@ -7297,14 +7297,19 @@
           "t": "2026-11-28T10:54:16.878224+00:00",
           "ccu": 238,
           "visits": 136201
+        },
+        {
+          "t": "2026-11-28T18:47:31.241860+00:00",
+          "ccu": 350,
+          "visits": 152120
         }
       ],
-      "latest_ccu": 238,
-      "latest_visits": 136201,
-      "last_seen": "2026-11-28T10:54:16.878224+00:00",
-      "trend_score": 100,
+      "latest_ccu": 350,
+      "latest_visits": 152120,
+      "last_seen": "2026-11-28T18:47:31.241860+00:00",
+      "trend_score": 90.4,
       "trend_label": "strong_upward",
-      "growth_ratio": 1.63
+      "growth_ratio": 1.01
     },
     "10777464027": {
       "name": "[\ud83c\udfb0HAKARI+NANAMI\ud83d\udc54] Jujutsu Ragdoll Sandbox",

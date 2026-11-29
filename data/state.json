@@ -7307,14 +7307,19 @@
           "t": "2026-11-29T07:58:27.787979+00:00",
           "ccu": 202,
           "visits": 175419
+        },
+        {
+          "t": "2026-11-29T16:55:01.366601+00:00",
+          "ccu": 849,
+          "visits": 197848
         }
       ],
-      "latest_ccu": 202,
-      "latest_visits": 175419,
-      "last_seen": "2026-11-29T07:58:27.787979+00:00",
-      "trend_score": 63.2,
-      "trend_label": "mild_upward",
-      "growth_ratio": 0.95
+      "latest_ccu": 849,
+      "latest_visits": 197848,
+      "last_seen": "2026-11-29T16:55:01.366601+00:00",
+      "trend_score": 100,
+      "trend_label": "strong_upward",
+      "growth_ratio": 1.6
     },
     "10777464027": {
       "name": "[\ud83c\udfb0HAKARI+NANAMI\ud83d\udc54] Jujutsu Ragdoll Sandbox",
@@ -7470,11 +7475,16 @@
           "t": "2026-11-29T07:58:27.787979+00:00",
           "ccu": 1250,
           "visits": 143999
+        },
+        {
+          "t": "2026-11-29T16:55:01.366601+00:00",
+          "ccu": 1401,
+          "visits": 162256
         }
       ],
-      "latest_ccu": 1250,
-      "latest_visits": 143999,
-      "last_seen": "2026-11-29T07:58:27.787979+00:00",
+      "latest_ccu": 1401,
+      "latest_visits": 162256,
+      "last_seen": "2026-11-29T16:55:01.366601+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null

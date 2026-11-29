@@ -7480,14 +7480,19 @@
           "t": "2026-11-29T16:55:01.366601+00:00",
           "ccu": 1401,
           "visits": 162256
+        },
+        {
+          "t": "2026-11-29T23:03:04.645850+00:00",
+          "ccu": 1562,
+          "visits": 183285
         }
       ],
-      "latest_ccu": 1401,
-      "latest_visits": 162256,
-      "last_seen": "2026-11-29T16:55:01.366601+00:00",
-      "trend_score": null,
-      "trend_label": "insufficient_data",
-      "growth_ratio": null
+      "latest_ccu": 1562,
+      "latest_visits": 183285,
+      "last_seen": "2026-11-29T23:03:04.645850+00:00",
+      "trend_score": 98.2,
+      "trend_label": "strong_upward",
+      "growth_ratio": 1.21
     },
     "10778709503": {
       "name": "The Hob (UPDATE)",
@@ -7508,6 +7513,29 @@
       "latest_ccu": 782,
       "latest_visits": 194984,
       "last_seen": "2026-11-29T07:58:27.787979+00:00",
+      "trend_score": null,
+      "trend_label": "insufficient_data",
+      "growth_ratio": null
+    },
+    "10773753345": {
+      "name": "[\ud83d\ude92\ud83d\ude91] FIRE & EMS: Berkshire",
+      "universeId": "10773753345",
+      "rootPlaceId": 138086712952726,
+      "description": "FIRE & EMS: Berkshire is a realistic EMS & FIRE experience on Roblox, designed to deliver an immersive and authentic representation of fire service operations, emergency response, and day-to-day duties.\n\n\u26a0\ufe0f **PRE-RELEASE NOTICE**\nFIRE & EMS: Berkshire is currently in active development. All gameplay, features, environments, and other content are subject to change and may not reflect the final rele",
+      "genre": "All",
+      "created": "2026-10-30T03:21:34.359Z",
+      "creatorName": "Wildworks Interactive",
+      "creatorType": "Group",
+      "history": [
+        {
+          "t": "2026-11-29T23:03:04.645850+00:00",
+          "ccu": 179,
+          "visits": 160535
+        }
+      ],
+      "latest_ccu": 179,
+      "latest_visits": 160535,
+      "last_seen": "2026-11-29T23:03:04.645850+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null

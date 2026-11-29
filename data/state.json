@@ -7302,14 +7302,19 @@
           "t": "2026-11-28T18:47:31.241860+00:00",
           "ccu": 350,
           "visits": 152120
+        },
+        {
+          "t": "2026-11-29T07:58:27.787979+00:00",
+          "ccu": 202,
+          "visits": 175419
         }
       ],
-      "latest_ccu": 350,
-      "latest_visits": 152120,
-      "last_seen": "2026-11-28T18:47:31.241860+00:00",
-      "trend_score": 90.4,
-      "trend_label": "strong_upward",
-      "growth_ratio": 1.01
+      "latest_ccu": 202,
+      "latest_visits": 175419,
+      "last_seen": "2026-11-29T07:58:27.787979+00:00",
+      "trend_score": 63.2,
+      "trend_label": "mild_upward",
+      "growth_ratio": 0.95
     },
     "10777464027": {
       "name": "[\ud83c\udfb0HAKARI+NANAMI\ud83d\udc54] Jujutsu Ragdoll Sandbox",
@@ -7460,11 +7465,39 @@
           "t": "2026-11-29T00:23:55.539447+00:00",
           "ccu": 1208,
           "visits": 121392
+        },
+        {
+          "t": "2026-11-29T07:58:27.787979+00:00",
+          "ccu": 1250,
+          "visits": 143999
         }
       ],
-      "latest_ccu": 1208,
-      "latest_visits": 121392,
-      "last_seen": "2026-11-29T00:23:55.539447+00:00",
+      "latest_ccu": 1250,
+      "latest_visits": 143999,
+      "last_seen": "2026-11-29T07:58:27.787979+00:00",
+      "trend_score": null,
+      "trend_label": "insufficient_data",
+      "growth_ratio": null
+    },
+    "10778709503": {
+      "name": "The Hob (UPDATE)",
+      "universeId": "10778709503",
+      "rootPlaceId": 117715242418080,
+      "description": "The Hob\n\nThe Hob is my first game, independently developed as a solo developer and inspired by various horror experiences. I'm continuously working to improve the game and introduce new content.\n\nYour feedback and support are greatly appreciated. Thank you for playing!",
+      "genre": "All",
+      "created": "2026-11-23T18:48:52.017Z",
+      "creatorName": "luii studio",
+      "creatorType": "Group",
+      "history": [
+        {
+          "t": "2026-11-29T07:58:27.787979+00:00",
+          "ccu": 782,
+          "visits": 194984
+        }
+      ],
+      "latest_ccu": 782,
+      "latest_visits": 194984,
+      "last_seen": "2026-11-29T07:58:27.787979+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null

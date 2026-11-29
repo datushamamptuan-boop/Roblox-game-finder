@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T00:23:55.539447+00:00",
-  "count": 126,
+  "generated_at": "2026-11-29T07:58:27.787979+00:00",
+  "count": 127,
   "games": [
     {
       "name": "\ud83d\udd25HELL\ud83d\udd25Mog or Die ",
@@ -1918,54 +1918,6 @@
       "growth_ratio": 1.41
     },
     {
-      "name": "[UPD 2] Cyberpunk: Implant Sandbox",
-      "universeId": "10775326124",
-      "rootPlaceId": 140056740260213,
-      "description": "game based of cyberpunk. still in beta expect updates.\nwill add ragdolls later.\nripperdoc still heavenly w.i.p dont expect flashy cutscenes brody.\nenjoy the game!\nwould love feedback and suggestions i can add in the game I READ ALL SUGGESTIONS AND FEEDBACK\nIF U DO NOT SEE AN UPDATE WHILE THERE SHOULD BE AN UPDATE IM PROBABLY BANNED.\nIF A MODERATOR IS READING THIS : ALL NPCS REPRESENT ROBOTS THAT A",
-      "genre": "All",
-      "created": "2026-11-08T10:29:22.352Z",
-      "creatorName": "pasapashahaha",
-      "creatorType": "User",
-      "history": [
-        {
-          "t": "2026-11-25T05:03:59.962332+00:00",
-          "ccu": 152,
-          "visits": 50446
-        },
-        {
-          "t": "2026-11-25T15:48:59.870373+00:00",
-          "ccu": 215,
-          "visits": 58073
-        },
-        {
-          "t": "2026-11-27T19:53:03.729755+00:00",
-          "ccu": 435,
-          "visits": 113280
-        },
-        {
-          "t": "2026-11-28T02:35:28.085221+00:00",
-          "ccu": 222,
-          "visits": 125649
-        },
-        {
-          "t": "2026-11-28T10:54:16.878224+00:00",
-          "ccu": 238,
-          "visits": 136201
-        },
-        {
-          "t": "2026-11-28T18:47:31.241860+00:00",
-          "ccu": 350,
-          "visits": 152120
-        }
-      ],
-      "latest_ccu": 350,
-      "latest_visits": 152120,
-      "last_seen": "2026-11-28T18:47:31.241860+00:00",
-      "trend_score": 90.4,
-      "trend_label": "strong_upward",
-      "growth_ratio": 1.01
-    },
-    {
       "name": "Light Up Christmas!",
       "universeId": "10775491401",
       "rootPlaceId": 92458743685236,
@@ -3328,6 +3280,59 @@
       "trend_score": 64.0,
       "trend_label": "mild_upward",
       "growth_ratio": 1.31
+    },
+    {
+      "name": "[UPD 2] Cyberpunk: Implant Sandbox",
+      "universeId": "10775326124",
+      "rootPlaceId": 140056740260213,
+      "description": "game based of cyberpunk. still in beta expect updates.\nwill add ragdolls later.\nripperdoc still heavenly w.i.p dont expect flashy cutscenes brody.\nenjoy the game!\nwould love feedback and suggestions i can add in the game I READ ALL SUGGESTIONS AND FEEDBACK\nIF U DO NOT SEE AN UPDATE WHILE THERE SHOULD BE AN UPDATE IM PROBABLY BANNED.\nIF A MODERATOR IS READING THIS : ALL NPCS REPRESENT ROBOTS THAT A",
+      "genre": "All",
+      "created": "2026-11-08T10:29:22.352Z",
+      "creatorName": "pasapashahaha",
+      "creatorType": "User",
+      "history": [
+        {
+          "t": "2026-11-25T05:03:59.962332+00:00",
+          "ccu": 152,
+          "visits": 50446
+        },
+        {
+          "t": "2026-11-25T15:48:59.870373+00:00",
+          "ccu": 215,
+          "visits": 58073
+        },
+        {
+          "t": "2026-11-27T19:53:03.729755+00:00",
+          "ccu": 435,
+          "visits": 113280
+        },
+        {
+          "t": "2026-11-28T02:35:28.085221+00:00",
+          "ccu": 222,
+          "visits": 125649
+        },
+        {
+          "t": "2026-11-28T10:54:16.878224+00:00",
+          "ccu": 238,
+          "visits": 136201
+        },
+        {
+          "t": "2026-11-28T18:47:31.241860+00:00",
+          "ccu": 350,
+          "visits": 152120
+        },
+        {
+          "t": "2026-11-29T07:58:27.787979+00:00",
+          "ccu": 202,
+          "visits": 175419
+        }
+      ],
+      "latest_ccu": 202,
+      "latest_visits": 175419,
+      "last_seen": "2026-11-29T07:58:27.787979+00:00",
+      "trend_score": 63.2,
+      "trend_label": "mild_upward",
+      "growth_ratio": 0.95
     },
     {
       "name": "[\ud83e\udd0d] Chiidoku",
@@ -7462,11 +7467,39 @@
           "t": "2026-11-29T00:23:55.539447+00:00",
           "ccu": 1208,
           "visits": 121392
+        },
+        {
+          "t": "2026-11-29T07:58:27.787979+00:00",
+          "ccu": 1250,
+          "visits": 143999
         }
       ],
-      "latest_ccu": 1208,
-      "latest_visits": 121392,
-      "last_seen": "2026-11-29T00:23:55.539447+00:00",
+      "latest_ccu": 1250,
+      "latest_visits": 143999,
+      "last_seen": "2026-11-29T07:58:27.787979+00:00",
+      "trend_score": null,
+      "trend_label": "insufficient_data",
+      "growth_ratio": null
+    },
+    {
+      "name": "The Hob (UPDATE)",
+      "universeId": "10778709503",
+      "rootPlaceId": 117715242418080,
+      "description": "The Hob\n\nThe Hob is my first game, independently developed as a solo developer and inspired by various horror experiences. I'm continuously working to improve the game and introduce new content.\n\nYour feedback and support are greatly appreciated. Thank you for playing!",
+      "genre": "All",
+      "created": "2026-11-23T18:48:52.017Z",
+      "creatorName": "luii studio",
+      "creatorType": "Group",
+      "history": [
+        {
+          "t": "2026-11-29T07:58:27.787979+00:00",
+          "ccu": 782,
+          "visits": 194984
+        }
+      ],
+      "latest_ccu": 782,
+      "latest_visits": 194984,
+      "last_seen": "2026-11-29T07:58:27.787979+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null

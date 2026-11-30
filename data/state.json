@@ -7541,11 +7541,16 @@
           "t": "2026-11-30T04:20:15.213098+00:00",
           "ccu": 101,
           "visits": 164312
+        },
+        {
+          "t": "2026-11-30T15:55:15.095343+00:00",
+          "ccu": 61,
+          "visits": 166636
         }
       ],
-      "latest_ccu": 101,
-      "latest_visits": 164312,
-      "last_seen": "2026-11-30T04:20:15.213098+00:00",
+      "latest_ccu": 61,
+      "latest_visits": 166636,
+      "last_seen": "2026-11-30T15:55:15.095343+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null

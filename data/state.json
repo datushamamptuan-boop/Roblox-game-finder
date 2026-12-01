@@ -7546,11 +7546,85 @@
           "t": "2026-11-30T15:55:15.095343+00:00",
           "ccu": 61,
           "visits": 166636
+        },
+        {
+          "t": "2026-12-01T06:38:20.306147+00:00",
+          "ccu": 54,
+          "visits": 174536
         }
       ],
-      "latest_ccu": 61,
-      "latest_visits": 166636,
-      "last_seen": "2026-11-30T15:55:15.095343+00:00",
+      "latest_ccu": 54,
+      "latest_visits": 174536,
+      "last_seen": "2026-12-01T06:38:20.306147+00:00",
+      "trend_score": 0,
+      "trend_label": "declining",
+      "growth_ratio": 0.41
+    },
+    "10780099901": {
+      "name": "[W3\ud83d\udca7] Fish For Sea Animals",
+      "universeId": "10780099901",
+      "rootPlaceId": 92705665492744,
+      "description": "\ud83c\udfa3 Welcome to Fish for Sea Animals! \ud83e\udd88\n\nCast your fishing rod into the ocean and catch incredible sea animals! \ud83c\udf0a The farther you cast, the RARER and more VALUABLE the animals become! Can you catch them all?\n\n\ud83d\udc1f HOW TO PLAY:\n\n\ud83c\udfa3 Cast & Catch: Throw your fishing line farther to catch increasingly rare sea animals!\n\n\ud83e\udd88 Collect Animals: Discover everything from tiny fish to GIANT legendary sea creatures!\n\n",
+      "genre": "All",
+      "created": "2026-11-30T21:46:32.661Z",
+      "creatorName": "DressCodez",
+      "creatorType": "Group",
+      "history": [
+        {
+          "t": "2026-12-01T06:38:20.306147+00:00",
+          "ccu": 9378,
+          "visits": 100310
+        }
+      ],
+      "latest_ccu": 9378,
+      "latest_visits": 100310,
+      "last_seen": "2026-12-01T06:38:20.306147+00:00",
+      "trend_score": null,
+      "trend_label": "insufficient_data",
+      "growth_ratio": null
+    },
+    "10776785836": {
+      "name": "Tribe Incremental",
+      "universeId": "10776785836",
+      "rootPlaceId": 74546458410972,
+      "description": "TRIBES ONLINE IS LIVE! Your tribe is no longer alone on the island. Send your 3 war bands and your Chief's War Cry into the new War Camp: beat 30 rival camps, attack real player bases to win trophies and climb the leagues, then watch the replay and take revenge. Create or join a clan with friends, rearrange your whole town with Edit Base, and enjoy a brand-new look.\n\n- WAR CAMP: 30 rival camps, up",
+      "genre": "All",
+      "created": "2026-11-15T02:34:14.894Z",
+      "creatorName": "Tribe Incremental",
+      "creatorType": "Group",
+      "history": [
+        {
+          "t": "2026-12-01T06:38:20.306147+00:00",
+          "ccu": 450,
+          "visits": 100566
+        }
+      ],
+      "latest_ccu": 450,
+      "latest_visits": 100566,
+      "last_seen": "2026-12-01T06:38:20.306147+00:00",
+      "trend_score": null,
+      "trend_label": "insufficient_data",
+      "growth_ratio": null
+    },
+    "10776955857": {
+      "name": "[UPD 1.5] Chess Battlegrounds",
+      "universeId": "10776955857",
+      "rootPlaceId": 99178169007202,
+      "description": "Yes, chess is that deep.\n\nShow everyone how brilliant you are!\nTHE ROOOOOOOOOOOK\n\n\ud83d\udcf1\ud83d\udcbb\ud83c\udfae Dive into the world of Chess Battlegrounds, playable on all devices.\n(PC, CONSOLE, MOBILE)\n\u2b50 Please consider liking and favoriting the game for more updates.\n\n\ud83d\udda5\ufe0f Controls:\n\nLeft Click - Punch\nG - Ultimate Mode\nF - Block\nQ - Dash\nQ (while ragdolled) - Ragdoll Cancel/Evasive\n",
+      "genre": "All",
+      "created": "2026-11-15T18:23:40.064Z",
+      "creatorName": "LocoStudios",
+      "creatorType": "Group",
+      "history": [
+        {
+          "t": "2026-12-01T06:38:20.306147+00:00",
+          "ccu": 373,
+          "visits": 130694
+        }
+      ],
+      "latest_ccu": 373,
+      "latest_visits": 130694,
+      "last_seen": "2026-12-01T06:38:20.306147+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null

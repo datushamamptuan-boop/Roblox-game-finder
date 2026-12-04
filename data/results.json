@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T04:35:24.741019+00:00",
-  "count": 131,
+  "generated_at": "2026-12-04T13:58:13.352075+00:00",
+  "count": 134,
   "games": [
     {
       "name": "\ud83d\udd25HELL\ud83d\udd25Mog or Die ",
@@ -7642,6 +7642,75 @@
       "latest_ccu": 1208,
       "latest_visits": 193969,
       "last_seen": "2026-12-02T03:37:25.069134+00:00",
+      "trend_score": null,
+      "trend_label": "insufficient_data",
+      "growth_ratio": null
+    },
+    {
+      "name": "[\ud83c\udf84ADVENT] Sanrio Card Opening",
+      "universeId": "10777930787",
+      "rootPlaceId": 76021891084354,
+      "description": "\ud83c\udf80 04.12 UPDATE \ud83c\udf80\n\n\ud83d\udcf1 NEW PHONE! Pick up your phone from the desk:\n\u2022 TRADE: now right inside your phone\n\u2022 AWARDS: complete your series and claim heart rewards\n\u2022 CODES: redeem codes for free gifts. Try SANRIOXMAS \ud83c\udf81\n\u2022 MARKET: coming soon!\n\n\ud83d\udd01 Trading\n\u2022 Trade your stickers!\n\u2022 Stickered cards keep their stickers when traded\n\u2022 Faster, smoother trades + warnings so you never trade for nothing\n\n\ud83d\udce6 Packs & Ca",
+      "genre": "All",
+      "created": "2026-11-20T00:27:03.429Z",
+      "creatorName": "Kitty Cards",
+      "creatorType": "Group",
+      "history": [
+        {
+          "t": "2026-12-04T13:58:13.352075+00:00",
+          "ccu": 491,
+          "visits": 195871
+        }
+      ],
+      "latest_ccu": 491,
+      "latest_visits": 195871,
+      "last_seen": "2026-12-04T13:58:13.352075+00:00",
+      "trend_score": null,
+      "trend_label": "insufficient_data",
+      "growth_ratio": null
+    },
+    {
+      "name": "How Well Do You Know Eachother [2 Player Quiz]",
+      "universeId": "10778515531",
+      "rootPlaceId": 121437278860752,
+      "description": "\ud83d\udc9e How well do you REALLY know each other? \ud83d\udc9e\n\nGrab your bestie and find out! \ud83d\udc40\n\u2728 Both of you answer real questions about yourselves\n\u2728 See how many answers match\n\u2728 Get your score\u2026 Total Opposites or Same Brain? \ud83e\udd2f\n\n\ud83d\udce6 Unlock packs like BFF, Family, Secrets and Hot Takes \ud83d\udd25\n\ud83c\udf81 Claim daily rewards\n\nInvite your bestie and put your friendship to the test! \ud83d\udc9c",
+      "genre": "All",
+      "created": "2026-11-22T17:52:50.823Z",
+      "creatorName": "\u795e\u306e\u624b",
+      "creatorType": "Group",
+      "history": [
+        {
+          "t": "2026-12-04T13:58:13.352075+00:00",
+          "ccu": 154,
+          "visits": 181802
+        }
+      ],
+      "latest_ccu": 154,
+      "latest_visits": 181802,
+      "last_seen": "2026-12-04T13:58:13.352075+00:00",
+      "trend_score": null,
+      "trend_label": "insufficient_data",
+      "growth_ratio": null
+    },
+    {
+      "name": "Burn Every Pixel \ud83d\udd25",
+      "universeId": "10776973448",
+      "rootPlaceId": 80334177393114,
+      "description": "\ud83c\udf9f\ufe0fUSE CODE MYSTERY FOR 3 RANDOM CHESTS \ud83c\udf9f\ufe0f\nWelcome to Burn Every Pixel!\nGrab a flamethrower and burn through MILLIONS of pixels, alone or with up to 4 friends. Upgrade your flame, beat bosses and uncover the secrets hidden inside every world!\n\n\ud83d\udd25 BURN EVERYTHING \u2014 Every pixel you burn turns into coins.\n\ud83c\udf0e 3 WORLDS \u2014 Burn through The Beginning, the Inferno and the Frozen Core.\n\u26a1 CRAZY ABILITIES \u2014 Call",
+      "genre": "All",
+      "created": "2026-11-15T19:40:39.729Z",
+      "creatorName": "StudioMade",
+      "creatorType": "Group",
+      "history": [
+        {
+          "t": "2026-12-04T13:58:13.352075+00:00",
+          "ccu": 1561,
+          "visits": 104383
+        }
+      ],
+      "latest_ccu": 1561,
+      "latest_visits": 104383,
+      "last_seen": "2026-12-04T13:58:13.352075+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null

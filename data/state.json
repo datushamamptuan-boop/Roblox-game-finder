@@ -7704,11 +7704,39 @@
           "t": "2026-12-04T13:58:13.352075+00:00",
           "ccu": 1561,
           "visits": 104383
+        },
+        {
+          "t": "2026-12-04T21:57:12.037811+00:00",
+          "ccu": 2210,
+          "visits": 151352
         }
       ],
-      "latest_ccu": 1561,
-      "latest_visits": 104383,
-      "last_seen": "2026-12-04T13:58:13.352075+00:00",
+      "latest_ccu": 2210,
+      "latest_visits": 151352,
+      "last_seen": "2026-12-04T21:57:12.037811+00:00",
+      "trend_score": null,
+      "trend_label": "insufficient_data",
+      "growth_ratio": null
+    },
+    "10778905805": {
+      "name": "krillion but anime \ud83e\udd8a [ULTIMATE]",
+      "universeId": "10778905805",
+      "rootPlaceId": 123266353884425,
+      "description": "krillion but anime \ud83e\udd8a \u2013 The Endless Fall\n\nThink you know anime? Prove it.\nName an answer to every question, but don't say what everyone says! The rarer your answer, the deeper you fall. Only true otaku reach the void.\n\n- \ud83c\udf8c 7,000+ anime and thousands of characters in the archive\n- \ud83d\uddfe Japanese titles count too (Boku no Hero, Shingeki no Kyojin...)\n- \ud83d\udcc5 Daily Dive: the same questions for everyone, once ",
+      "genre": "All",
+      "created": "2026-11-24T21:32:47.062Z",
+      "creatorName": "monix studio",
+      "creatorType": "Group",
+      "history": [
+        {
+          "t": "2026-12-04T21:57:12.037811+00:00",
+          "ccu": 417,
+          "visits": 77382
+        }
+      ],
+      "latest_ccu": 417,
+      "latest_visits": 77382,
+      "last_seen": "2026-12-04T21:57:12.037811+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null

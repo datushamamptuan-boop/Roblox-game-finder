@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T03:33:03.272543+00:00",
-  "count": 135,
+  "generated_at": "2026-12-05T12:37:58.981777+00:00",
+  "count": 136,
   "games": [
     {
       "name": "\ud83d\udd25HELL\ud83d\udd25Mog or Die ",
@@ -7744,11 +7744,39 @@
           "t": "2026-12-05T03:33:03.272543+00:00",
           "ccu": 391,
           "visits": 90017
+        },
+        {
+          "t": "2026-12-05T12:37:58.981777+00:00",
+          "ccu": 172,
+          "visits": 101157
         }
       ],
-      "latest_ccu": 391,
-      "latest_visits": 90017,
-      "last_seen": "2026-12-05T03:33:03.272543+00:00",
+      "latest_ccu": 172,
+      "latest_visits": 101157,
+      "last_seen": "2026-12-05T12:37:58.981777+00:00",
+      "trend_score": null,
+      "trend_label": "insufficient_data",
+      "growth_ratio": null
+    },
+    {
+      "name": "DOGMA [BETA]",
+      "universeId": "10780214258",
+      "rootPlaceId": 123794585534266,
+      "description": "DOGMA [BETA]\n\nDESTROY. THE. GOD. MACHINE.\n\nIn a post-human world, with nobody left to maintain it, the GOD MACHINE has gone mad. Once, you lived on the surface with the rest of the GOD MACHINE's creations. Now you are wrongfully imprisoned, BANISHED along with all the defects. Make your way to the GOD MACHINE and shut it down!\n\nInspired by: Little Nightmares, Grace, Dandy's World, Doors\n\nDOGMA is ",
+      "genre": "All",
+      "created": "2026-12-01T15:22:36.444Z",
+      "creatorName": "DOGMA GAME",
+      "creatorType": "Group",
+      "history": [
+        {
+          "t": "2026-12-05T12:37:58.981777+00:00",
+          "ccu": 1130,
+          "visits": 151884
+        }
+      ],
+      "latest_ccu": 1130,
+      "latest_visits": 151884,
+      "last_seen": "2026-12-05T12:37:58.981777+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null

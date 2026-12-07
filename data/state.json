@@ -7778,6 +7778,29 @@
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null
+    },
+    "10779613180": {
+      "name": "[UPD] Jazz Band Simulator",
+      "universeId": "10779613180",
+      "rootPlaceId": 115705328300641,
+      "description": "\ud83c\udfb7 Join the jazz band and take the spotlight! Play live with friends in a jazz club where everyone can hear the notes you nail\u2026 and the ones you miss. \ud83c\udf45\n\n\ud83c\udfba PICK YOUR INSTRUMENT\nGrab an open seat on sax, trumpet, or trombone, or join the rhythm section on piano, bass, drums, or percussion. Pick your difficulty, hit the falling notes, and swing with your friends.\n\n\u2728 TAKE YOUR SOLO\nWhen the camera swi",
+      "genre": "All",
+      "created": "2026-11-28T18:45:13.506Z",
+      "creatorName": "gumballsnakeman",
+      "creatorType": "User",
+      "history": [
+        {
+          "t": "2026-12-07T01:06:19.383782+00:00",
+          "ccu": 1826,
+          "visits": 135602
+        }
+      ],
+      "latest_ccu": 1826,
+      "latest_visits": 135602,
+      "last_seen": "2026-12-07T01:06:19.383782+00:00",
+      "trend_score": null,
+      "trend_label": "insufficient_data",
+      "growth_ratio": null
     }
   }
 }

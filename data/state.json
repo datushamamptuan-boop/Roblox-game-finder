@@ -7793,11 +7793,16 @@
           "t": "2026-12-07T01:06:19.383782+00:00",
           "ccu": 1826,
           "visits": 135602
+        },
+        {
+          "t": "2026-12-07T09:58:20.857003+00:00",
+          "ccu": 722,
+          "visits": 187114
         }
       ],
-      "latest_ccu": 1826,
-      "latest_visits": 135602,
-      "last_seen": "2026-12-07T01:06:19.383782+00:00",
+      "latest_ccu": 722,
+      "latest_visits": 187114,
+      "last_seen": "2026-12-07T09:58:20.857003+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null

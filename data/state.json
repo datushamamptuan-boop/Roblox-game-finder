@@ -7806,6 +7806,29 @@
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null
+    },
+    "10778615241": {
+      "name": "[\ud83d\udd0d] LAST SEEN ONLINE",
+      "universeId": "10778615241",
+      "rootPlaceId": 134123256807115,
+      "description": "LAST SEEN ONLINE is a detective game played entirely on a missing person's computer. No maps, no running around. Just you, their files, and the truth hidden somewhere inside.\n\nCrack the password. Read their messages and emails. Dig through photos, notes, calendars, browser history and the recycle bin. Every app is a real place to search, and every case is built from clues you find yourself.\n\n\ud83d\udd0e Inv",
+      "genre": "All",
+      "created": "2026-11-23T05:00:36.559Z",
+      "creatorName": "Elqora Studios",
+      "creatorType": "Group",
+      "history": [
+        {
+          "t": "2026-12-11T20:41:10.275171+00:00",
+          "ccu": 288,
+          "visits": 124353
+        }
+      ],
+      "latest_ccu": 288,
+      "latest_visits": 124353,
+      "last_seen": "2026-12-11T20:41:10.275171+00:00",
+      "trend_score": null,
+      "trend_label": "insufficient_data",
+      "growth_ratio": null
     }
   }
 }

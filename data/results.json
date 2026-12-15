@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T07:08:03.739196+00:00",
-  "count": 138,
+  "generated_at": "2026-12-15T03:52:00.119024+00:00",
+  "count": 139,
   "games": [
     {
       "name": "\ud83d\udd25HELL\ud83d\udd25Mog or Die ",
@@ -7828,6 +7828,29 @@
       "latest_ccu": 288,
       "latest_visits": 124353,
       "last_seen": "2026-12-11T20:41:10.275171+00:00",
+      "trend_score": null,
+      "trend_label": "insufficient_data",
+      "growth_ratio": null
+    },
+    {
+      "name": "Rogue Zombies ALPHA",
+      "universeId": "10774854167",
+      "rootPlaceId": 140443758824129,
+      "description": "Survive endless zombie waves on 2 current maps, unlock doors, upgrade your loadout, unlock new cards and run squads with friends. Expect bugs. (This version of the game does NOT represent anything near the final product)\n\nHOW DO I PLAY?\nGet through each level, Buy Doors & Guns for Credits & choose your Card after each Round. Can you figure out how to escape?\n\nKEYS (PC)\nMove with WASD\nAim with Mous",
+      "genre": "All",
+      "created": "2026-11-05T19:59:40.272Z",
+      "creatorName": "4Coins",
+      "creatorType": "Group",
+      "history": [
+        {
+          "t": "2026-12-15T03:52:00.119024+00:00",
+          "ccu": 503,
+          "visits": 111152
+        }
+      ],
+      "latest_ccu": 503,
+      "latest_visits": 111152,
+      "last_seen": "2026-12-15T03:52:00.119024+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null

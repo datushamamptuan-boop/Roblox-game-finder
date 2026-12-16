@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T03:52:00.119024+00:00",
-  "count": 139,
+  "generated_at": "2026-12-16T00:11:05.743420+00:00",
+  "count": 142,
   "games": [
     {
       "name": "\ud83d\udd25HELL\ud83d\udd25Mog or Die ",
@@ -7846,11 +7846,85 @@
           "t": "2026-12-15T03:52:00.119024+00:00",
           "ccu": 503,
           "visits": 111152
+        },
+        {
+          "t": "2026-12-16T00:11:05.743420+00:00",
+          "ccu": 411,
+          "visits": 144916
         }
       ],
-      "latest_ccu": 503,
-      "latest_visits": 111152,
-      "last_seen": "2026-12-15T03:52:00.119024+00:00",
+      "latest_ccu": 411,
+      "latest_visits": 144916,
+      "last_seen": "2026-12-16T00:11:05.743420+00:00",
+      "trend_score": null,
+      "trend_label": "insufficient_data",
+      "growth_ratio": null
+    },
+    {
+      "name": "SUPES [SPIDER + TELEKINESIS]",
+      "universeId": "10772501568",
+      "rootPlaceId": 83200528182906,
+      "description": "New Code @ 2500 LIKES\nLast like goal code: THXFOR1KLIKES\n\nPowers are obtained by using Serum V\n\n<< WELCOME TO SUPES, This is a open world fighting game where you fight to survive in the city. Gear yourself up, buy a car, get a helicopter, do a heist with your crew and set yourself up for a fight against the supes, or become one. Fight rival crews, steal their loot, and upgrade your weapons to beco",
+      "genre": "All",
+      "created": "2026-10-23T04:05:29.58Z",
+      "creatorName": "bird game okey",
+      "creatorType": "Group",
+      "history": [
+        {
+          "t": "2026-12-16T00:11:05.743420+00:00",
+          "ccu": 1294,
+          "visits": 160479
+        }
+      ],
+      "latest_ccu": 1294,
+      "latest_visits": 160479,
+      "last_seen": "2026-12-16T00:11:05.743420+00:00",
+      "trend_score": null,
+      "trend_label": "insufficient_data",
+      "growth_ratio": null
+    },
+    {
+      "name": "[\ud83c\udf84] MootSpace",
+      "universeId": "10772137321",
+      "rootPlaceId": 75874966993251,
+      "description": "\ud83c\udf84MERRY MOOTDAYS: NEW GIFT AND SANTA EVENTS, PLUS MORE!\n\ud83c\udfe2 MOOTSPACE is an IMMERSIVE apartment design sim! Move into a Brooklyn studio, DECORATE every inch, EARN Skybux and BUILD a room worthy of ROOM OF THE WEEK!\n\n\ud83d\udecb\ufe0f DESIGN: HUNDREDS of furniture pieces, wallpapers, floors and lights. Place, stack, turn and recolor ANYTHING in the room editor. New items WEEKLY!\n\n\ud83d\udcb0 EARN: Work odd jobs for the Super,",
+      "genre": "All",
+      "created": "2026-10-20T20:30:26.936Z",
+      "creatorName": "denpabun",
+      "creatorType": "User",
+      "history": [
+        {
+          "t": "2026-12-16T00:11:05.743420+00:00",
+          "ccu": 1043,
+          "visits": 111739
+        }
+      ],
+      "latest_ccu": 1043,
+      "latest_visits": 111739,
+      "last_seen": "2026-12-16T00:11:05.743420+00:00",
+      "trend_score": null,
+      "trend_label": "insufficient_data",
+      "growth_ratio": null
+    },
+    {
+      "name": "[\ud83c\udf93] Get Into College!",
+      "universeId": "10778624607",
+      "rootPlaceId": 109209943737851,
+      "description": "Study hard, apply, and GET INTO COLLEGE! \ud83d\udcec\n\n250 LIKES \ud83d\udc4d for FREE ELITE college code!!\n\n\ud83d\udcd8 Tap to study and earn Knowledge\n\ud83e\udde0 Train your Grades, SAT and AP, then ace fun minigames\n\ud83c\udfeb Pick your colleges and send your applications\n\ud83d\udcec Open your letters on Decision Day: ACCEPTED or REJECTED?!\n\u2728 Collect all 46 colleges, from Likely to LEGENDARY (plus secret ones \ud83e\udd2b)\n\ud83c\udf1f Hunt rare Honors, Scholarship and 1% Ful",
+      "genre": "All",
+      "created": "2026-11-23T06:37:26.578Z",
+      "creatorName": "coozak747",
+      "creatorType": "User",
+      "history": [
+        {
+          "t": "2026-12-16T00:11:05.743420+00:00",
+          "ccu": 603,
+          "visits": 94781
+        }
+      ],
+      "latest_ccu": 603,
+      "latest_visits": 94781,
+      "last_seen": "2026-12-16T00:11:05.743420+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null

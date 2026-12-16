@@ -7849,11 +7849,16 @@
           "t": "2026-12-16T00:11:05.743420+00:00",
           "ccu": 411,
           "visits": 144916
+        },
+        {
+          "t": "2026-12-16T11:49:15.922379+00:00",
+          "ccu": 215,
+          "visits": 165273
         }
       ],
-      "latest_ccu": 411,
-      "latest_visits": 144916,
-      "last_seen": "2026-12-16T00:11:05.743420+00:00",
+      "latest_ccu": 215,
+      "latest_visits": 165273,
+      "last_seen": "2026-12-16T11:49:15.922379+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null
@@ -7872,11 +7877,16 @@
           "t": "2026-12-16T00:11:05.743420+00:00",
           "ccu": 1294,
           "visits": 160479
+        },
+        {
+          "t": "2026-12-16T11:49:15.922379+00:00",
+          "ccu": 865,
+          "visits": 195606
         }
       ],
-      "latest_ccu": 1294,
-      "latest_visits": 160479,
-      "last_seen": "2026-12-16T00:11:05.743420+00:00",
+      "latest_ccu": 865,
+      "latest_visits": 195606,
+      "last_seen": "2026-12-16T11:49:15.922379+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null
@@ -7895,11 +7905,16 @@
           "t": "2026-12-16T00:11:05.743420+00:00",
           "ccu": 1043,
           "visits": 111739
+        },
+        {
+          "t": "2026-12-16T11:49:15.922379+00:00",
+          "ccu": 482,
+          "visits": 140227
         }
       ],
-      "latest_ccu": 1043,
-      "latest_visits": 111739,
-      "last_seen": "2026-12-16T00:11:05.743420+00:00",
+      "latest_ccu": 482,
+      "latest_visits": 140227,
+      "last_seen": "2026-12-16T11:49:15.922379+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null
@@ -7918,11 +7933,39 @@
           "t": "2026-12-16T00:11:05.743420+00:00",
           "ccu": 603,
           "visits": 94781
+        },
+        {
+          "t": "2026-12-16T11:49:15.922379+00:00",
+          "ccu": 265,
+          "visits": 110358
         }
       ],
-      "latest_ccu": 603,
-      "latest_visits": 94781,
-      "last_seen": "2026-12-16T00:11:05.743420+00:00",
+      "latest_ccu": 265,
+      "latest_visits": 110358,
+      "last_seen": "2026-12-16T11:49:15.922379+00:00",
+      "trend_score": null,
+      "trend_label": "insufficient_data",
+      "growth_ratio": null
+    },
+    "10781968860": {
+      "name": "Check Your Robux Spent & Stats!",
+      "universeId": "10781968860",
+      "rootPlaceId": 82643136976679,
+      "description": "\ud83d\udd0d Welcome to Check your Robux Spent & Stats!\n\nCheck your robux spent, total walk distance, total deaths, total games joined, and your playtime estimation.\n\n\ud83c\udfae Features:\n\ud83d\udd52 Get an estimate of your stats!\n\ud83e\udde0 Simple one-click gameplay!\n\ud83d\udc6b Check how much your friends have played!\n\u2705 100% game-based, no personal data needed!\n\n\u26a0\ufe0f Donation Notes:\n\u2022 Roblox Plus required.\n\u2022 If you're under 18, donations may req",
+      "genre": "All",
+      "created": "2026-12-06T22:38:34.337Z",
+      "creatorName": "Larp_Squad",
+      "creatorType": "Group",
+      "history": [
+        {
+          "t": "2026-12-16T11:49:15.922379+00:00",
+          "ccu": 458,
+          "visits": 184479
+        }
+      ],
+      "latest_ccu": 458,
+      "latest_visits": 184479,
+      "last_seen": "2026-12-16T11:49:15.922379+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null

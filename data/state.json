@@ -7968,14 +7968,19 @@
           "t": "2026-12-17T01:46:18.385994+00:00",
           "ccu": 883,
           "visits": 139478
+        },
+        {
+          "t": "2026-12-17T08:17:04.343377+00:00",
+          "ccu": 338,
+          "visits": 153660
         }
       ],
-      "latest_ccu": 883,
-      "latest_visits": 139478,
-      "last_seen": "2026-12-17T01:46:18.385994+00:00",
-      "trend_score": 100,
+      "latest_ccu": 338,
+      "latest_visits": 153660,
+      "last_seen": "2026-12-17T08:17:04.343377+00:00",
+      "trend_score": 80.2,
       "trend_label": "strong_upward",
-      "growth_ratio": 1.96
+      "growth_ratio": 1.57
     },
     "10781968860": {
       "name": "Check Your Robux Spent & Stats!",
@@ -7996,6 +8001,75 @@
       "latest_ccu": 458,
       "latest_visits": 184479,
       "last_seen": "2026-12-16T11:49:15.922379+00:00",
+      "trend_score": null,
+      "trend_label": "insufficient_data",
+      "growth_ratio": null
+    },
+    "10779859122": {
+      "name": "Thrift Off!",
+      "universeId": "10779859122",
+      "rootPlaceId": 111608858745844,
+      "description": "Welcome to Thrift Off \ud83d\udc5a\n\nHOW TO PLAY:\n\ud83d\udc57 THRIFT for clothing!\n\ud83c\udd9a COMPETE for the best board using your clothing\n\ud83c\udfc6 WIN rounds to earn cash and grow your collection! \n\nJoin the community for updates \ud83d\udc93",
+      "genre": "All",
+      "created": "2026-11-29T19:39:37.849Z",
+      "creatorName": "Thrift Alchemy",
+      "creatorType": "Group",
+      "history": [
+        {
+          "t": "2026-12-17T08:17:04.343377+00:00",
+          "ccu": 1269,
+          "visits": 88540
+        }
+      ],
+      "latest_ccu": 1269,
+      "latest_visits": 88540,
+      "last_seen": "2026-12-17T08:17:04.343377+00:00",
+      "trend_score": null,
+      "trend_label": "insufficient_data",
+      "growth_ratio": null
+    },
+    "10771959469": {
+      "name": "CALAMITY [EARLY ACCESS] ",
+      "universeId": "10771959469",
+      "rootPlaceId": 113191753203169,
+      "description": "John Calamity",
+      "genre": "All",
+      "created": "2026-10-19T18:37:19.488Z",
+      "creatorName": "Sushi Deluxe Studios",
+      "creatorType": "Group",
+      "history": [
+        {
+          "t": "2026-12-17T08:17:04.343377+00:00",
+          "ccu": 4239,
+          "visits": 185085
+        }
+      ],
+      "latest_ccu": 4239,
+      "latest_visits": 185085,
+      "last_seen": "2026-12-17T08:17:04.343377+00:00",
+      "trend_score": null,
+      "trend_label": "insufficient_data",
+      "growth_ratio": null
+    },
+    "10781512482": {
+      "name": "Cheat at Chess!",
+      "universeId": "10781512482",
+      "rootPlaceId": 103459682087739,
+      "description": "\ud83d\udcdd Cheat At Chess!\n\n\u265f\ufe0f The tournament has started. You can\u2019t play chess. But your phone can\u2026 and THE ARBITER IS WATCHING! \ud83d\udc40\n\n\ud83d\udcf1 Snap your screen and your phone shows you the best move!\n\ud83e\udd16 Play real players from around the world, or the bots!\n\ud83d\udea8 Get caught? He SLAMS your phone and takes it for the rest of the match!\n\u23f1\ufe0f Blitz, Rapid or Classical: pick your time control!\n\u2b50 Earn stars, upgrade your phone ",
+      "genre": "All",
+      "created": "2026-12-05T17:49:43.74Z",
+      "creatorName": "Everest Studios.",
+      "creatorType": "Group",
+      "history": [
+        {
+          "t": "2026-12-17T08:17:04.343377+00:00",
+          "ccu": 240,
+          "visits": 153922
+        }
+      ],
+      "latest_ccu": 240,
+      "latest_visits": 153922,
+      "last_seen": "2026-12-17T08:17:04.343377+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null

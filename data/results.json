@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:58:13.347096+00:00",
+  "generated_at": "2026-12-17T01:46:18.385994+00:00",
   "count": 143,
   "games": [
     {
@@ -994,6 +994,82 @@
       "trend_score": 100,
       "trend_label": "strong_upward",
       "growth_ratio": 1.6
+    },
+    {
+      "name": "[\ud83c\udf84] MootSpace",
+      "universeId": "10772137321",
+      "rootPlaceId": 75874966993251,
+      "description": "\ud83c\udf84MERRY MOOTDAYS: NEW GIFT AND SANTA EVENTS, PLUS MORE!\n\ud83c\udfe2 MOOTSPACE is an IMMERSIVE apartment design sim! Move into a Brooklyn studio, DECORATE every inch, EARN Skybux and BUILD a room worthy of ROOM OF THE WEEK!\n\n\ud83d\udecb\ufe0f DESIGN: HUNDREDS of furniture pieces, wallpapers, floors and lights. Place, stack, turn and recolor ANYTHING in the room editor. New items WEEKLY!\n\n\ud83d\udcb0 EARN: Work odd jobs for the Super,",
+      "genre": "All",
+      "created": "2026-10-20T20:30:26.936Z",
+      "creatorName": "denpabun",
+      "creatorType": "User",
+      "history": [
+        {
+          "t": "2026-12-16T00:11:05.743420+00:00",
+          "ccu": 1043,
+          "visits": 111739
+        },
+        {
+          "t": "2026-12-16T11:49:15.922379+00:00",
+          "ccu": 482,
+          "visits": 140227
+        },
+        {
+          "t": "2026-12-16T20:58:13.347096+00:00",
+          "ccu": 1221,
+          "visits": 162551
+        },
+        {
+          "t": "2026-12-17T01:46:18.385994+00:00",
+          "ccu": 1361,
+          "visits": 182602
+        }
+      ],
+      "latest_ccu": 1361,
+      "latest_visits": 182602,
+      "last_seen": "2026-12-17T01:46:18.385994+00:00",
+      "trend_score": 100,
+      "trend_label": "strong_upward",
+      "growth_ratio": 1.69
+    },
+    {
+      "name": "[\ud83c\udf93] Get Into College!",
+      "universeId": "10778624607",
+      "rootPlaceId": 109209943737851,
+      "description": "Study hard, apply, and GET INTO COLLEGE! \ud83d\udcec\n\n250 LIKES \ud83d\udc4d for FREE ELITE college code!!\n\n\ud83d\udcd8 Tap to study and earn Knowledge\n\ud83e\udde0 Train your Grades, SAT and AP, then ace fun minigames\n\ud83c\udfeb Pick your colleges and send your applications\n\ud83d\udcec Open your letters on Decision Day: ACCEPTED or REJECTED?!\n\u2728 Collect all 46 colleges, from Likely to LEGENDARY (plus secret ones \ud83e\udd2b)\n\ud83c\udf1f Hunt rare Honors, Scholarship and 1% Ful",
+      "genre": "All",
+      "created": "2026-11-23T06:37:26.578Z",
+      "creatorName": "coozak747",
+      "creatorType": "User",
+      "history": [
+        {
+          "t": "2026-12-16T00:11:05.743420+00:00",
+          "ccu": 603,
+          "visits": 94781
+        },
+        {
+          "t": "2026-12-16T11:49:15.922379+00:00",
+          "ccu": 265,
+          "visits": 110358
+        },
+        {
+          "t": "2026-12-16T20:58:13.347096+00:00",
+          "ccu": 819,
+          "visits": 125704
+        },
+        {
+          "t": "2026-12-17T01:46:18.385994+00:00",
+          "ccu": 883,
+          "visits": 139478
+        }
+      ],
+      "latest_ccu": 883,
+      "latest_visits": 139478,
+      "last_seen": "2026-12-17T01:46:18.385994+00:00",
+      "trend_score": 100,
+      "trend_label": "strong_upward",
+      "growth_ratio": 1.96
     },
     {
       "name": "Survive a Psycho",
@@ -4588,6 +4664,49 @@
       "growth_ratio": 0.96
     },
     {
+      "name": "Rogue Zombies ALPHA",
+      "universeId": "10774854167",
+      "rootPlaceId": 140443758824129,
+      "description": "Survive endless zombie waves on 2 current maps, unlock doors, upgrade your loadout, unlock new cards and run squads with friends. Expect bugs. (This version of the game does NOT represent anything near the final product)\n\nHOW DO I PLAY?\nGet through each level, Buy Doors & Guns for Credits & choose your Card after each Round. Can you figure out how to escape?\n\nKEYS (PC)\nMove with WASD\nAim with Mous",
+      "genre": "All",
+      "created": "2026-11-05T19:59:40.272Z",
+      "creatorName": "4Coins",
+      "creatorType": "Group",
+      "history": [
+        {
+          "t": "2026-12-15T03:52:00.119024+00:00",
+          "ccu": 503,
+          "visits": 111152
+        },
+        {
+          "t": "2026-12-16T00:11:05.743420+00:00",
+          "ccu": 411,
+          "visits": 144916
+        },
+        {
+          "t": "2026-12-16T11:49:15.922379+00:00",
+          "ccu": 215,
+          "visits": 165273
+        },
+        {
+          "t": "2026-12-16T20:58:13.347096+00:00",
+          "ccu": 409,
+          "visits": 178786
+        },
+        {
+          "t": "2026-12-17T01:46:18.385994+00:00",
+          "ccu": 507,
+          "visits": 189138
+        }
+      ],
+      "latest_ccu": 507,
+      "latest_visits": 189138,
+      "last_seen": "2026-12-17T01:46:18.385994+00:00",
+      "trend_score": 43.7,
+      "trend_label": "flat_or_mixed",
+      "growth_ratio": 0.82
+    },
+    {
       "name": "Zee",
       "universeId": "10765699106",
       "rootPlaceId": 71136648011095,
@@ -5923,44 +6042,6 @@
       "trend_score": 0,
       "trend_label": "declining",
       "growth_ratio": 0.41
-    },
-    {
-      "name": "Rogue Zombies ALPHA",
-      "universeId": "10774854167",
-      "rootPlaceId": 140443758824129,
-      "description": "Survive endless zombie waves on 2 current maps, unlock doors, upgrade your loadout, unlock new cards and run squads with friends. Expect bugs. (This version of the game does NOT represent anything near the final product)\n\nHOW DO I PLAY?\nGet through each level, Buy Doors & Guns for Credits & choose your Card after each Round. Can you figure out how to escape?\n\nKEYS (PC)\nMove with WASD\nAim with Mous",
-      "genre": "All",
-      "created": "2026-11-05T19:59:40.272Z",
-      "creatorName": "4Coins",
-      "creatorType": "Group",
-      "history": [
-        {
-          "t": "2026-12-15T03:52:00.119024+00:00",
-          "ccu": 503,
-          "visits": 111152
-        },
-        {
-          "t": "2026-12-16T00:11:05.743420+00:00",
-          "ccu": 411,
-          "visits": 144916
-        },
-        {
-          "t": "2026-12-16T11:49:15.922379+00:00",
-          "ccu": 215,
-          "visits": 165273
-        },
-        {
-          "t": "2026-12-16T20:58:13.347096+00:00",
-          "ccu": 409,
-          "visits": 178786
-        }
-      ],
-      "latest_ccu": 409,
-      "latest_visits": 178786,
-      "last_seen": "2026-12-16T20:58:13.347096+00:00",
-      "trend_score": 0,
-      "trend_label": "declining",
-      "growth_ratio": 0.68
     },
     {
       "name": "The Cosalazo 2 ",
@@ -7894,72 +7975,6 @@
       "latest_ccu": 865,
       "latest_visits": 195606,
       "last_seen": "2026-12-16T11:49:15.922379+00:00",
-      "trend_score": null,
-      "trend_label": "insufficient_data",
-      "growth_ratio": null
-    },
-    {
-      "name": "[\ud83c\udf84] MootSpace",
-      "universeId": "10772137321",
-      "rootPlaceId": 75874966993251,
-      "description": "\ud83c\udf84MERRY MOOTDAYS: NEW GIFT AND SANTA EVENTS, PLUS MORE!\n\ud83c\udfe2 MOOTSPACE is an IMMERSIVE apartment design sim! Move into a Brooklyn studio, DECORATE every inch, EARN Skybux and BUILD a room worthy of ROOM OF THE WEEK!\n\n\ud83d\udecb\ufe0f DESIGN: HUNDREDS of furniture pieces, wallpapers, floors and lights. Place, stack, turn and recolor ANYTHING in the room editor. New items WEEKLY!\n\n\ud83d\udcb0 EARN: Work odd jobs for the Super,",
-      "genre": "All",
-      "created": "2026-10-20T20:30:26.936Z",
-      "creatorName": "denpabun",
-      "creatorType": "User",
-      "history": [
-        {
-          "t": "2026-12-16T00:11:05.743420+00:00",
-          "ccu": 1043,
-          "visits": 111739
-        },
-        {
-          "t": "2026-12-16T11:49:15.922379+00:00",
-          "ccu": 482,
-          "visits": 140227
-        },
-        {
-          "t": "2026-12-16T20:58:13.347096+00:00",
-          "ccu": 1221,
-          "visits": 162551
-        }
-      ],
-      "latest_ccu": 1221,
-      "latest_visits": 162551,
-      "last_seen": "2026-12-16T20:58:13.347096+00:00",
-      "trend_score": null,
-      "trend_label": "insufficient_data",
-      "growth_ratio": null
-    },
-    {
-      "name": "[\ud83c\udf93] Get Into College!",
-      "universeId": "10778624607",
-      "rootPlaceId": 109209943737851,
-      "description": "Study hard, apply, and GET INTO COLLEGE! \ud83d\udcec\n\n250 LIKES \ud83d\udc4d for FREE ELITE college code!!\n\n\ud83d\udcd8 Tap to study and earn Knowledge\n\ud83e\udde0 Train your Grades, SAT and AP, then ace fun minigames\n\ud83c\udfeb Pick your colleges and send your applications\n\ud83d\udcec Open your letters on Decision Day: ACCEPTED or REJECTED?!\n\u2728 Collect all 46 colleges, from Likely to LEGENDARY (plus secret ones \ud83e\udd2b)\n\ud83c\udf1f Hunt rare Honors, Scholarship and 1% Ful",
-      "genre": "All",
-      "created": "2026-11-23T06:37:26.578Z",
-      "creatorName": "coozak747",
-      "creatorType": "User",
-      "history": [
-        {
-          "t": "2026-12-16T00:11:05.743420+00:00",
-          "ccu": 603,
-          "visits": 94781
-        },
-        {
-          "t": "2026-12-16T11:49:15.922379+00:00",
-          "ccu": 265,
-          "visits": 110358
-        },
-        {
-          "t": "2026-12-16T20:58:13.347096+00:00",
-          "ccu": 819,
-          "visits": 125704
-        }
-      ],
-      "latest_ccu": 819,
-      "latest_visits": 125704,
-      "last_seen": "2026-12-16T20:58:13.347096+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null

@@ -7859,14 +7859,19 @@
           "t": "2026-12-16T20:58:13.347096+00:00",
           "ccu": 409,
           "visits": 178786
+        },
+        {
+          "t": "2026-12-17T01:46:18.385994+00:00",
+          "ccu": 507,
+          "visits": 189138
         }
       ],
-      "latest_ccu": 409,
-      "latest_visits": 178786,
-      "last_seen": "2026-12-16T20:58:13.347096+00:00",
-      "trend_score": 0,
-      "trend_label": "declining",
-      "growth_ratio": 0.68
+      "latest_ccu": 507,
+      "latest_visits": 189138,
+      "last_seen": "2026-12-17T01:46:18.385994+00:00",
+      "trend_score": 43.7,
+      "trend_label": "flat_or_mixed",
+      "growth_ratio": 0.82
     },
     "10772501568": {
       "name": "SUPES [SPIDER + TELEKINESIS]",
@@ -7920,14 +7925,19 @@
           "t": "2026-12-16T20:58:13.347096+00:00",
           "ccu": 1221,
           "visits": 162551
+        },
+        {
+          "t": "2026-12-17T01:46:18.385994+00:00",
+          "ccu": 1361,
+          "visits": 182602
         }
       ],
-      "latest_ccu": 1221,
-      "latest_visits": 162551,
-      "last_seen": "2026-12-16T20:58:13.347096+00:00",
-      "trend_score": null,
-      "trend_label": "insufficient_data",
-      "growth_ratio": null
+      "latest_ccu": 1361,
+      "latest_visits": 182602,
+      "last_seen": "2026-12-17T01:46:18.385994+00:00",
+      "trend_score": 100,
+      "trend_label": "strong_upward",
+      "growth_ratio": 1.69
     },
     "10778624607": {
       "name": "[\ud83c\udf93] Get Into College!",
@@ -7953,14 +7963,19 @@
           "t": "2026-12-16T20:58:13.347096+00:00",
           "ccu": 819,
           "visits": 125704
+        },
+        {
+          "t": "2026-12-17T01:46:18.385994+00:00",
+          "ccu": 883,
+          "visits": 139478
         }
       ],
-      "latest_ccu": 819,
-      "latest_visits": 125704,
-      "last_seen": "2026-12-16T20:58:13.347096+00:00",
-      "trend_score": null,
-      "trend_label": "insufficient_data",
-      "growth_ratio": null
+      "latest_ccu": 883,
+      "latest_visits": 139478,
+      "last_seen": "2026-12-17T01:46:18.385994+00:00",
+      "trend_score": 100,
+      "trend_label": "strong_upward",
+      "growth_ratio": 1.96
     },
     "10781968860": {
       "name": "Check Your Robux Spent & Stats!",

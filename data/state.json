@@ -7978,14 +7978,19 @@
           "t": "2026-12-17T15:14:14.243016+00:00",
           "ccu": 552,
           "visits": 162155
+        },
+        {
+          "t": "2026-12-17T19:49:22.257719+00:00",
+          "ccu": 703,
+          "visits": 172174
         }
       ],
-      "latest_ccu": 552,
-      "latest_visits": 162155,
-      "last_seen": "2026-12-17T15:14:14.243016+00:00",
-      "trend_score": 52.7,
-      "trend_label": "flat_or_mixed",
-      "growth_ratio": 1.05
+      "latest_ccu": 703,
+      "latest_visits": 172174,
+      "last_seen": "2026-12-17T19:49:22.257719+00:00",
+      "trend_score": 65.8,
+      "trend_label": "mild_upward",
+      "growth_ratio": 1.1
     },
     "10781968860": {
       "name": "Check Your Robux Spent & Stats!",
@@ -8029,11 +8034,16 @@
           "t": "2026-12-17T15:14:14.243016+00:00",
           "ccu": 2671,
           "visits": 125593
+        },
+        {
+          "t": "2026-12-17T19:49:22.257719+00:00",
+          "ccu": 4080,
+          "visits": 167280
         }
       ],
-      "latest_ccu": 2671,
-      "latest_visits": 125593,
-      "last_seen": "2026-12-17T15:14:14.243016+00:00",
+      "latest_ccu": 4080,
+      "latest_visits": 167280,
+      "last_seen": "2026-12-17T19:49:22.257719+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null
@@ -8080,11 +8090,16 @@
           "t": "2026-12-17T15:14:14.243016+00:00",
           "ccu": 185,
           "visits": 168395
+        },
+        {
+          "t": "2026-12-17T19:49:22.257719+00:00",
+          "ccu": 268,
+          "visits": 174264
         }
       ],
-      "latest_ccu": 185,
-      "latest_visits": 168395,
-      "last_seen": "2026-12-17T15:14:14.243016+00:00",
+      "latest_ccu": 268,
+      "latest_visits": 174264,
+      "last_seen": "2026-12-17T19:49:22.257719+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null

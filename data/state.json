@@ -7983,14 +7983,19 @@
           "t": "2026-12-17T19:49:22.257719+00:00",
           "ccu": 703,
           "visits": 172174
+        },
+        {
+          "t": "2026-12-17T23:29:57.529330+00:00",
+          "ccu": 881,
+          "visits": 182845
         }
       ],
-      "latest_ccu": 703,
-      "latest_visits": 172174,
-      "last_seen": "2026-12-17T19:49:22.257719+00:00",
-      "trend_score": 65.8,
-      "trend_label": "mild_upward",
-      "growth_ratio": 1.1
+      "latest_ccu": 881,
+      "latest_visits": 182845,
+      "last_seen": "2026-12-17T23:29:57.529330+00:00",
+      "trend_score": 74.8,
+      "trend_label": "strong_upward",
+      "growth_ratio": 0.96
     },
     "10781968860": {
       "name": "Check Your Robux Spent & Stats!",
@@ -8100,6 +8105,29 @@
       "latest_ccu": 268,
       "latest_visits": 174264,
       "last_seen": "2026-12-17T19:49:22.257719+00:00",
+      "trend_score": null,
+      "trend_label": "insufficient_data",
+      "growth_ratio": null
+    },
+    "10779925885": {
+      "name": "A Little To The Right",
+      "universeId": "10779925885",
+      "rootPlaceId": 135183531956009,
+      "description": "\ud83d\udc3e Welcome to A Little to the Right!\n\nFind a little peace in a world of perfectly placed things. Sort, stack, arrange, and organize everyday objects in a cozy puzzle experience designed to satisfy your brain!\n\n\ud83e\udde9 Solve satisfying organization puzzles\n\ud83c\udfa8 Discover hidden patterns and creative solutions\n\u2b50 Collect stars and unlock new levels\n\ud83d\udc31 Watch out for mischievous little paws\n\ud83c\udf37 Relax and play at you",
+      "genre": "All",
+      "created": "2026-11-30T02:51:35.186Z",
+      "creatorName": "SkyOfSoleil",
+      "creatorType": "User",
+      "history": [
+        {
+          "t": "2026-12-17T23:29:57.529330+00:00",
+          "ccu": 585,
+          "visits": 74928
+        }
+      ],
+      "latest_ccu": 585,
+      "latest_visits": 74928,
+      "last_seen": "2026-12-17T23:29:57.529330+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null

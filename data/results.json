@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T19:49:22.257719+00:00",
-  "count": 146,
+  "generated_at": "2026-12-17T23:29:57.529330+00:00",
+  "count": 147,
   "games": [
     {
       "name": "\ud83d\udd25HELL\ud83d\udd25Mog or Die ",
@@ -2264,6 +2264,64 @@
       "growth_ratio": 1.18
     },
     {
+      "name": "[\ud83c\udf93] Get Into College!",
+      "universeId": "10778624607",
+      "rootPlaceId": 109209943737851,
+      "description": "Study hard, apply, and GET INTO COLLEGE! \ud83d\udcec\n\n250 LIKES \ud83d\udc4d for FREE ELITE college code!!\n\n\ud83d\udcd8 Tap to study and earn Knowledge\n\ud83e\udde0 Train your Grades, SAT and AP, then ace fun minigames\n\ud83c\udfeb Pick your colleges and send your applications\n\ud83d\udcec Open your letters on Decision Day: ACCEPTED or REJECTED?!\n\u2728 Collect all 46 colleges, from Likely to LEGENDARY (plus secret ones \ud83e\udd2b)\n\ud83c\udf1f Hunt rare Honors, Scholarship and 1% Ful",
+      "genre": "All",
+      "created": "2026-11-23T06:37:26.578Z",
+      "creatorName": "coozak747",
+      "creatorType": "User",
+      "history": [
+        {
+          "t": "2026-12-16T00:11:05.743420+00:00",
+          "ccu": 603,
+          "visits": 94781
+        },
+        {
+          "t": "2026-12-16T11:49:15.922379+00:00",
+          "ccu": 265,
+          "visits": 110358
+        },
+        {
+          "t": "2026-12-16T20:58:13.347096+00:00",
+          "ccu": 819,
+          "visits": 125704
+        },
+        {
+          "t": "2026-12-17T01:46:18.385994+00:00",
+          "ccu": 883,
+          "visits": 139478
+        },
+        {
+          "t": "2026-12-17T08:17:04.343377+00:00",
+          "ccu": 338,
+          "visits": 153660
+        },
+        {
+          "t": "2026-12-17T15:14:14.243016+00:00",
+          "ccu": 552,
+          "visits": 162155
+        },
+        {
+          "t": "2026-12-17T19:49:22.257719+00:00",
+          "ccu": 703,
+          "visits": 172174
+        },
+        {
+          "t": "2026-12-17T23:29:57.529330+00:00",
+          "ccu": 881,
+          "visits": 182845
+        }
+      ],
+      "latest_ccu": 881,
+      "latest_visits": 182845,
+      "last_seen": "2026-12-17T23:29:57.529330+00:00",
+      "trend_score": 74.8,
+      "trend_label": "strong_upward",
+      "growth_ratio": 0.96
+    },
+    {
       "name": "CoinHunt [\u20ac\ud83d\udcb6Euros Batch #1]",
       "universeId": "10766745701",
       "rootPlaceId": 97576917444381,
@@ -3091,59 +3149,6 @@
       "trend_score": 66.1,
       "trend_label": "mild_upward",
       "growth_ratio": 1.35
-    },
-    {
-      "name": "[\ud83c\udf93] Get Into College!",
-      "universeId": "10778624607",
-      "rootPlaceId": 109209943737851,
-      "description": "Study hard, apply, and GET INTO COLLEGE! \ud83d\udcec\n\n250 LIKES \ud83d\udc4d for FREE ELITE college code!!\n\n\ud83d\udcd8 Tap to study and earn Knowledge\n\ud83e\udde0 Train your Grades, SAT and AP, then ace fun minigames\n\ud83c\udfeb Pick your colleges and send your applications\n\ud83d\udcec Open your letters on Decision Day: ACCEPTED or REJECTED?!\n\u2728 Collect all 46 colleges, from Likely to LEGENDARY (plus secret ones \ud83e\udd2b)\n\ud83c\udf1f Hunt rare Honors, Scholarship and 1% Ful",
-      "genre": "All",
-      "created": "2026-11-23T06:37:26.578Z",
-      "creatorName": "coozak747",
-      "creatorType": "User",
-      "history": [
-        {
-          "t": "2026-12-16T00:11:05.743420+00:00",
-          "ccu": 603,
-          "visits": 94781
-        },
-        {
-          "t": "2026-12-16T11:49:15.922379+00:00",
-          "ccu": 265,
-          "visits": 110358
-        },
-        {
-          "t": "2026-12-16T20:58:13.347096+00:00",
-          "ccu": 819,
-          "visits": 125704
-        },
-        {
-          "t": "2026-12-17T01:46:18.385994+00:00",
-          "ccu": 883,
-          "visits": 139478
-        },
-        {
-          "t": "2026-12-17T08:17:04.343377+00:00",
-          "ccu": 338,
-          "visits": 153660
-        },
-        {
-          "t": "2026-12-17T15:14:14.243016+00:00",
-          "ccu": 552,
-          "visits": 162155
-        },
-        {
-          "t": "2026-12-17T19:49:22.257719+00:00",
-          "ccu": 703,
-          "visits": 172174
-        }
-      ],
-      "latest_ccu": 703,
-      "latest_visits": 172174,
-      "last_seen": "2026-12-17T19:49:22.257719+00:00",
-      "trend_score": 65.8,
-      "trend_label": "mild_upward",
-      "growth_ratio": 1.1
     },
     {
       "name": "Loop [ALPHA]",
@@ -8102,6 +8107,29 @@
       "latest_ccu": 268,
       "latest_visits": 174264,
       "last_seen": "2026-12-17T19:49:22.257719+00:00",
+      "trend_score": null,
+      "trend_label": "insufficient_data",
+      "growth_ratio": null
+    },
+    {
+      "name": "A Little To The Right",
+      "universeId": "10779925885",
+      "rootPlaceId": 135183531956009,
+      "description": "\ud83d\udc3e Welcome to A Little to the Right!\n\nFind a little peace in a world of perfectly placed things. Sort, stack, arrange, and organize everyday objects in a cozy puzzle experience designed to satisfy your brain!\n\n\ud83e\udde9 Solve satisfying organization puzzles\n\ud83c\udfa8 Discover hidden patterns and creative solutions\n\u2b50 Collect stars and unlock new levels\n\ud83d\udc31 Watch out for mischievous little paws\n\ud83c\udf37 Relax and play at you",
+      "genre": "All",
+      "created": "2026-11-30T02:51:35.186Z",
+      "creatorName": "SkyOfSoleil",
+      "creatorType": "User",
+      "history": [
+        {
+          "t": "2026-12-17T23:29:57.529330+00:00",
+          "ccu": 585,
+          "visits": 74928
+        }
+      ],
+      "latest_ccu": 585,
+      "latest_visits": 74928,
+      "last_seen": "2026-12-17T23:29:57.529330+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null

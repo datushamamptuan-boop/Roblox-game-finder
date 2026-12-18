@@ -8133,11 +8133,16 @@
           "t": "2026-12-18T02:45:13.158973+00:00",
           "ccu": 422,
           "visits": 82724
+        },
+        {
+          "t": "2026-12-18T09:22:57.539301+00:00",
+          "ccu": 162,
+          "visits": 91068
         }
       ],
-      "latest_ccu": 422,
-      "latest_visits": 82724,
-      "last_seen": "2026-12-18T02:45:13.158973+00:00",
+      "latest_ccu": 162,
+      "latest_visits": 91068,
+      "last_seen": "2026-12-18T09:22:57.539301+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null
@@ -8161,6 +8166,29 @@
       "latest_ccu": 2422,
       "latest_visits": 188379,
       "last_seen": "2026-12-18T02:45:13.158973+00:00",
+      "trend_score": null,
+      "trend_label": "insufficient_data",
+      "growth_ratio": null
+    },
+    "10779706510": {
+      "name": "Evolution Simulator",
+      "universeId": "10779706510",
+      "rootPlaceId": 100467515579848,
+      "description": "ALPHA VERSION. EXPECT MANY BUGS\n\na game where you inherit the genetics of 2 players\nwhen you grow up you can partner with another player and repeat the cycle\noptimize your genetics by partnering with players with desirable traits\nrandom mutations can make it easier to adapt to harsh environments\nbuild a tribe or evolve into an entirely new species if you want\n\ngame made by @T4rkh",
+      "genre": "All",
+      "created": "2026-11-29T04:30:00.263Z",
+      "creatorName": "y1p's games",
+      "creatorType": "Group",
+      "history": [
+        {
+          "t": "2026-12-18T09:22:57.539301+00:00",
+          "ccu": 773,
+          "visits": 185318
+        }
+      ],
+      "latest_ccu": 773,
+      "latest_visits": 185318,
+      "last_seen": "2026-12-18T09:22:57.539301+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null

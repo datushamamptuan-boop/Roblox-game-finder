@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T15:57:59.949299+00:00",
+  "generated_at": "2026-12-18T20:28:10.553236+00:00",
   "count": 149,
   "games": [
     {
@@ -6097,14 +6097,19 @@
           "t": "2026-12-18T15:57:59.949299+00:00",
           "ccu": 226,
           "visits": 97235
+        },
+        {
+          "t": "2026-12-18T20:28:10.553236+00:00",
+          "ccu": 264,
+          "visits": 102814
         }
       ],
-      "latest_ccu": 226,
-      "latest_visits": 97235,
-      "last_seen": "2026-12-18T15:57:59.949299+00:00",
+      "latest_ccu": 264,
+      "latest_visits": 102814,
+      "last_seen": "2026-12-18T20:28:10.553236+00:00",
       "trend_score": 0,
       "trend_label": "declining",
-      "growth_ratio": 0.39
+      "growth_ratio": 0.43
     },
     {
       "name": "The Cosalazo 2 ",

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T23:29:57.529330+00:00",
-  "count": 147,
+  "generated_at": "2026-12-18T02:45:13.158973+00:00",
+  "count": 148,
   "games": [
     {
       "name": "\ud83d\udd25HELL\ud83d\udd25Mog or Die ",
@@ -2153,6 +2153,69 @@
       "growth_ratio": 1.51
     },
     {
+      "name": "[\ud83c\udf93] Get Into College!",
+      "universeId": "10778624607",
+      "rootPlaceId": 109209943737851,
+      "description": "Study hard, apply, and GET INTO COLLEGE! \ud83d\udcec\n\n250 LIKES \ud83d\udc4d for FREE ELITE college code!!\n\n\ud83d\udcd8 Tap to study and earn Knowledge\n\ud83e\udde0 Train your Grades, SAT and AP, then ace fun minigames\n\ud83c\udfeb Pick your colleges and send your applications\n\ud83d\udcec Open your letters on Decision Day: ACCEPTED or REJECTED?!\n\u2728 Collect all 46 colleges, from Likely to LEGENDARY (plus secret ones \ud83e\udd2b)\n\ud83c\udf1f Hunt rare Honors, Scholarship and 1% Ful",
+      "genre": "All",
+      "created": "2026-11-23T06:37:26.578Z",
+      "creatorName": "coozak747",
+      "creatorType": "User",
+      "history": [
+        {
+          "t": "2026-12-16T00:11:05.743420+00:00",
+          "ccu": 603,
+          "visits": 94781
+        },
+        {
+          "t": "2026-12-16T11:49:15.922379+00:00",
+          "ccu": 265,
+          "visits": 110358
+        },
+        {
+          "t": "2026-12-16T20:58:13.347096+00:00",
+          "ccu": 819,
+          "visits": 125704
+        },
+        {
+          "t": "2026-12-17T01:46:18.385994+00:00",
+          "ccu": 883,
+          "visits": 139478
+        },
+        {
+          "t": "2026-12-17T08:17:04.343377+00:00",
+          "ccu": 338,
+          "visits": 153660
+        },
+        {
+          "t": "2026-12-17T15:14:14.243016+00:00",
+          "ccu": 552,
+          "visits": 162155
+        },
+        {
+          "t": "2026-12-17T19:49:22.257719+00:00",
+          "ccu": 703,
+          "visits": 172174
+        },
+        {
+          "t": "2026-12-17T23:29:57.529330+00:00",
+          "ccu": 881,
+          "visits": 182845
+        },
+        {
+          "t": "2026-12-18T02:45:13.158973+00:00",
+          "ccu": 828,
+          "visits": 191674
+        }
+      ],
+      "latest_ccu": 828,
+      "latest_visits": 191674,
+      "last_seen": "2026-12-18T02:45:13.158973+00:00",
+      "trend_score": 79.0,
+      "trend_label": "strong_upward",
+      "growth_ratio": 1.03
+    },
+    {
       "name": "Horde Defenders",
       "universeId": "10766114988",
       "rootPlaceId": 93237333081860,
@@ -2262,64 +2325,6 @@
       "trend_score": 76.8,
       "trend_label": "strong_upward",
       "growth_ratio": 1.18
-    },
-    {
-      "name": "[\ud83c\udf93] Get Into College!",
-      "universeId": "10778624607",
-      "rootPlaceId": 109209943737851,
-      "description": "Study hard, apply, and GET INTO COLLEGE! \ud83d\udcec\n\n250 LIKES \ud83d\udc4d for FREE ELITE college code!!\n\n\ud83d\udcd8 Tap to study and earn Knowledge\n\ud83e\udde0 Train your Grades, SAT and AP, then ace fun minigames\n\ud83c\udfeb Pick your colleges and send your applications\n\ud83d\udcec Open your letters on Decision Day: ACCEPTED or REJECTED?!\n\u2728 Collect all 46 colleges, from Likely to LEGENDARY (plus secret ones \ud83e\udd2b)\n\ud83c\udf1f Hunt rare Honors, Scholarship and 1% Ful",
-      "genre": "All",
-      "created": "2026-11-23T06:37:26.578Z",
-      "creatorName": "coozak747",
-      "creatorType": "User",
-      "history": [
-        {
-          "t": "2026-12-16T00:11:05.743420+00:00",
-          "ccu": 603,
-          "visits": 94781
-        },
-        {
-          "t": "2026-12-16T11:49:15.922379+00:00",
-          "ccu": 265,
-          "visits": 110358
-        },
-        {
-          "t": "2026-12-16T20:58:13.347096+00:00",
-          "ccu": 819,
-          "visits": 125704
-        },
-        {
-          "t": "2026-12-17T01:46:18.385994+00:00",
-          "ccu": 883,
-          "visits": 139478
-        },
-        {
-          "t": "2026-12-17T08:17:04.343377+00:00",
-          "ccu": 338,
-          "visits": 153660
-        },
-        {
-          "t": "2026-12-17T15:14:14.243016+00:00",
-          "ccu": 552,
-          "visits": 162155
-        },
-        {
-          "t": "2026-12-17T19:49:22.257719+00:00",
-          "ccu": 703,
-          "visits": 172174
-        },
-        {
-          "t": "2026-12-17T23:29:57.529330+00:00",
-          "ccu": 881,
-          "visits": 182845
-        }
-      ],
-      "latest_ccu": 881,
-      "latest_visits": 182845,
-      "last_seen": "2026-12-17T23:29:57.529330+00:00",
-      "trend_score": 74.8,
-      "trend_label": "strong_upward",
-      "growth_ratio": 0.96
     },
     {
       "name": "CoinHunt [\u20ac\ud83d\udcb6Euros Batch #1]",
@@ -8125,11 +8130,39 @@
           "t": "2026-12-17T23:29:57.529330+00:00",
           "ccu": 585,
           "visits": 74928
+        },
+        {
+          "t": "2026-12-18T02:45:13.158973+00:00",
+          "ccu": 422,
+          "visits": 82724
         }
       ],
-      "latest_ccu": 585,
-      "latest_visits": 74928,
-      "last_seen": "2026-12-17T23:29:57.529330+00:00",
+      "latest_ccu": 422,
+      "latest_visits": 82724,
+      "last_seen": "2026-12-18T02:45:13.158973+00:00",
+      "trend_score": null,
+      "trend_label": "insufficient_data",
+      "growth_ratio": null
+    },
+    {
+      "name": "[ Pok\u00e9mon Brick Bronze ] [ Bronze Redux ]",
+      "universeId": "10788307903",
+      "rootPlaceId": 92629063542431,
+      "description": "The adventure now goes through all 8 gyms, the League and a big post-game. Note that you will not be able to trade or battle with other players UNTIL you beat the first gym.\n\nJoin our community under the Social Links section for codes and news on upcoming updates!\n\nThe game is mobile and console compatible.\n\nLots of hard work has gone into this.\nWe greatly appreciate your patience and support.",
+      "genre": "All",
+      "created": "2026-12-15T20:21:39.662Z",
+      "creatorName": "Bronze Redux",
+      "creatorType": "Group",
+      "history": [
+        {
+          "t": "2026-12-18T02:45:13.158973+00:00",
+          "ccu": 2422,
+          "visits": 188379
+        }
+      ],
+      "latest_ccu": 2422,
+      "latest_visits": 188379,
+      "last_seen": "2026-12-18T02:45:13.158973+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null

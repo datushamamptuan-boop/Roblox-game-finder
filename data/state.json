@@ -7988,14 +7988,19 @@
           "t": "2026-12-17T23:29:57.529330+00:00",
           "ccu": 881,
           "visits": 182845
+        },
+        {
+          "t": "2026-12-18T02:45:13.158973+00:00",
+          "ccu": 828,
+          "visits": 191674
         }
       ],
-      "latest_ccu": 881,
-      "latest_visits": 182845,
-      "last_seen": "2026-12-17T23:29:57.529330+00:00",
-      "trend_score": 74.8,
+      "latest_ccu": 828,
+      "latest_visits": 191674,
+      "last_seen": "2026-12-18T02:45:13.158973+00:00",
+      "trend_score": 79.0,
       "trend_label": "strong_upward",
-      "growth_ratio": 0.96
+      "growth_ratio": 1.03
     },
     "10781968860": {
       "name": "Check Your Robux Spent & Stats!",
@@ -8123,11 +8128,39 @@
           "t": "2026-12-17T23:29:57.529330+00:00",
           "ccu": 585,
           "visits": 74928
+        },
+        {
+          "t": "2026-12-18T02:45:13.158973+00:00",
+          "ccu": 422,
+          "visits": 82724
         }
       ],
-      "latest_ccu": 585,
-      "latest_visits": 74928,
-      "last_seen": "2026-12-17T23:29:57.529330+00:00",
+      "latest_ccu": 422,
+      "latest_visits": 82724,
+      "last_seen": "2026-12-18T02:45:13.158973+00:00",
+      "trend_score": null,
+      "trend_label": "insufficient_data",
+      "growth_ratio": null
+    },
+    "10788307903": {
+      "name": "[ Pok\u00e9mon Brick Bronze ] [ Bronze Redux ]",
+      "universeId": "10788307903",
+      "rootPlaceId": 92629063542431,
+      "description": "The adventure now goes through all 8 gyms, the League and a big post-game. Note that you will not be able to trade or battle with other players UNTIL you beat the first gym.\n\nJoin our community under the Social Links section for codes and news on upcoming updates!\n\nThe game is mobile and console compatible.\n\nLots of hard work has gone into this.\nWe greatly appreciate your patience and support.",
+      "genre": "All",
+      "created": "2026-12-15T20:21:39.662Z",
+      "creatorName": "Bronze Redux",
+      "creatorType": "Group",
+      "history": [
+        {
+          "t": "2026-12-18T02:45:13.158973+00:00",
+          "ccu": 2422,
+          "visits": 188379
+        }
+      ],
+      "latest_ccu": 2422,
+      "latest_visits": 188379,
+      "last_seen": "2026-12-18T02:45:13.158973+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null

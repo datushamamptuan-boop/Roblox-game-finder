@@ -8148,14 +8148,19 @@
           "t": "2026-12-18T20:28:10.553236+00:00",
           "ccu": 264,
           "visits": 102814
+        },
+        {
+          "t": "2026-12-18T23:54:57.566285+00:00",
+          "ccu": 285,
+          "visits": 107657
         }
       ],
-      "latest_ccu": 264,
-      "latest_visits": 102814,
-      "last_seen": "2026-12-18T20:28:10.553236+00:00",
+      "latest_ccu": 285,
+      "latest_visits": 107657,
+      "last_seen": "2026-12-18T23:54:57.566285+00:00",
       "trend_score": 0,
       "trend_label": "declining",
-      "growth_ratio": 0.43
+      "growth_ratio": 0.66
     },
     "10788307903": {
       "name": "[ Pok\u00e9mon Brick Bronze ] [ Bronze Redux ]",

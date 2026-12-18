@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T09:22:57.539301+00:00",
+  "generated_at": "2026-12-18T15:57:59.949299+00:00",
   "count": 149,
   "games": [
     {
@@ -6069,6 +6069,44 @@
       "growth_ratio": 0.41
     },
     {
+      "name": "A Little To The Right",
+      "universeId": "10779925885",
+      "rootPlaceId": 135183531956009,
+      "description": "\ud83d\udc3e Welcome to A Little to the Right!\n\nFind a little peace in a world of perfectly placed things. Sort, stack, arrange, and organize everyday objects in a cozy puzzle experience designed to satisfy your brain!\n\n\ud83e\udde9 Solve satisfying organization puzzles\n\ud83c\udfa8 Discover hidden patterns and creative solutions\n\u2b50 Collect stars and unlock new levels\n\ud83d\udc31 Watch out for mischievous little paws\n\ud83c\udf37 Relax and play at you",
+      "genre": "All",
+      "created": "2026-11-30T02:51:35.186Z",
+      "creatorName": "SkyOfSoleil",
+      "creatorType": "User",
+      "history": [
+        {
+          "t": "2026-12-17T23:29:57.529330+00:00",
+          "ccu": 585,
+          "visits": 74928
+        },
+        {
+          "t": "2026-12-18T02:45:13.158973+00:00",
+          "ccu": 422,
+          "visits": 82724
+        },
+        {
+          "t": "2026-12-18T09:22:57.539301+00:00",
+          "ccu": 162,
+          "visits": 91068
+        },
+        {
+          "t": "2026-12-18T15:57:59.949299+00:00",
+          "ccu": 226,
+          "visits": 97235
+        }
+      ],
+      "latest_ccu": 226,
+      "latest_visits": 97235,
+      "last_seen": "2026-12-18T15:57:59.949299+00:00",
+      "trend_score": 0,
+      "trend_label": "declining",
+      "growth_ratio": 0.39
+    },
+    {
       "name": "The Cosalazo 2 ",
       "universeId": "10739137760",
       "rootPlaceId": 133473642879498,
@@ -8112,39 +8150,6 @@
       "latest_ccu": 268,
       "latest_visits": 174264,
       "last_seen": "2026-12-17T19:49:22.257719+00:00",
-      "trend_score": null,
-      "trend_label": "insufficient_data",
-      "growth_ratio": null
-    },
-    {
-      "name": "A Little To The Right",
-      "universeId": "10779925885",
-      "rootPlaceId": 135183531956009,
-      "description": "\ud83d\udc3e Welcome to A Little to the Right!\n\nFind a little peace in a world of perfectly placed things. Sort, stack, arrange, and organize everyday objects in a cozy puzzle experience designed to satisfy your brain!\n\n\ud83e\udde9 Solve satisfying organization puzzles\n\ud83c\udfa8 Discover hidden patterns and creative solutions\n\u2b50 Collect stars and unlock new levels\n\ud83d\udc31 Watch out for mischievous little paws\n\ud83c\udf37 Relax and play at you",
-      "genre": "All",
-      "created": "2026-11-30T02:51:35.186Z",
-      "creatorName": "SkyOfSoleil",
-      "creatorType": "User",
-      "history": [
-        {
-          "t": "2026-12-17T23:29:57.529330+00:00",
-          "ccu": 585,
-          "visits": 74928
-        },
-        {
-          "t": "2026-12-18T02:45:13.158973+00:00",
-          "ccu": 422,
-          "visits": 82724
-        },
-        {
-          "t": "2026-12-18T09:22:57.539301+00:00",
-          "ccu": 162,
-          "visits": 91068
-        }
-      ],
-      "latest_ccu": 162,
-      "latest_visits": 91068,
-      "last_seen": "2026-12-18T09:22:57.539301+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null

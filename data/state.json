@@ -8207,6 +8207,29 @@
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null
+    },
+    "10779998225": {
+      "name": "Dangerous Cargo!",
+      "universeId": "10779998225",
+      "rootPlaceId": 72112867339754,
+      "description": "Haul cargo across a huge ocean where the waves get massive. Trade between ports, hunt pirates, or go rogue and raid ships yourself.\n\n\u2022 Buy low, sell high, or race the clock on delivery jobs\n\u2022 40+ ships to collect, from tiny skiffs to warships\n\u2022 Hunt pirates for bounties, or turn outlaw and get chased by the navy\n\u2022 Catch huge air off waves and land flips, barrel rolls and spins for cash\n\u2022 NPC sea b",
+      "genre": "All",
+      "created": "2026-11-30T13:50:00.766Z",
+      "creatorName": "Dangerous Cargo Community",
+      "creatorType": "Group",
+      "history": [
+        {
+          "t": "2026-12-19T04:49:12.268805+00:00",
+          "ccu": 1068,
+          "visits": 182980
+        }
+      ],
+      "latest_ccu": 1068,
+      "latest_visits": 182980,
+      "last_seen": "2026-12-19T04:49:12.268805+00:00",
+      "trend_score": null,
+      "trend_label": "insufficient_data",
+      "growth_ratio": null
     }
   }
 }

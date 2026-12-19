@@ -8230,6 +8230,29 @@
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null
+    },
+    "10782541548": {
+      "name": "Build a Book Nook",
+      "universeId": "10782541548",
+      "rootPlaceId": 82116014037463,
+      "description": "Build tiny wooden book nooks by hand in this cozy simulator, from sealed box to a glowing little world on your shelf!\n\n\ud83d\udce6 Order a kit on the laptop and open the box\n\ud83e\udeb5 Pop the pieces out of their sheets\n\u2702\ufe0f Snip the paper and press on the stickers\n\ud83d\udca1 Flip the switch and watch it light up\n\ud83c\udfe0 Show it off in your cabinet\n\n\ud83e\udd1d BUILD WITH A FRIEND\nSit down together and build one kit, piece by piece\n\nMORE KITS",
+      "genre": "All",
+      "created": "2026-12-08T23:22:47.074Z",
+      "creatorName": "Game Thing",
+      "creatorType": "Group",
+      "history": [
+        {
+          "t": "2026-12-19T10:36:24.246487+00:00",
+          "ccu": 623,
+          "visits": 123866
+        }
+      ],
+      "latest_ccu": 623,
+      "latest_visits": 123866,
+      "last_seen": "2026-12-19T10:36:24.246487+00:00",
+      "trend_score": null,
+      "trend_label": "insufficient_data",
+      "growth_ratio": null
     }
   }
 }

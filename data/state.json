@@ -8255,14 +8255,19 @@
           "t": "2026-12-19T19:19:12.908637+00:00",
           "ccu": 462,
           "visits": 143287
+        },
+        {
+          "t": "2026-12-19T22:24:28.468872+00:00",
+          "ccu": 493,
+          "visits": 148879
         }
       ],
-      "latest_ccu": 462,
-      "latest_visits": 143287,
-      "last_seen": "2026-12-19T19:19:12.908637+00:00",
-      "trend_score": null,
-      "trend_label": "insufficient_data",
-      "growth_ratio": null
+      "latest_ccu": 493,
+      "latest_visits": 148879,
+      "last_seen": "2026-12-19T22:24:28.468872+00:00",
+      "trend_score": 22.2,
+      "trend_label": "declining",
+      "growth_ratio": 1.0
     }
   }
 }

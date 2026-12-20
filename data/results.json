@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T13:35:08.671362+00:00",
-  "count": 151,
+  "generated_at": "2026-12-20T17:57:24.453270+00:00",
+  "count": 152,
   "games": [
     {
       "name": "\ud83d\udd25HELL\ud83d\udd25Mog or Die ",
@@ -8272,6 +8272,29 @@
       "latest_ccu": 1068,
       "latest_visits": 182980,
       "last_seen": "2026-12-19T04:49:12.268805+00:00",
+      "trend_score": null,
+      "trend_label": "insufficient_data",
+      "growth_ratio": null
+    },
+    {
+      "name": "HELIOS",
+      "universeId": "10777873126",
+      "rootPlaceId": 88071281611576,
+      "description": "The night is far from over. Solve, hide, survive.\n\nYou and up to 3 friends are trapped in a dark hotel. Something walks its halls.\n\n\ud83c\udfa7 Headphones and max graphics recommended.\n\u26a0\ufe0f Horror game : jumpscares, flashing images and loud sounds.\n\ud83d\udee0\ufe0f Early development : expect some bugs.\n\nControls :\nE - interact\nLeft Shift - run\nF - flashlight\nT - whistle\nG - emotes\n1-4 - items\nN - menu / help",
+      "genre": "All",
+      "created": "2026-11-19T17:07:39.798Z",
+      "creatorName": "Nereus.",
+      "creatorType": "Group",
+      "history": [
+        {
+          "t": "2026-12-20T17:57:24.453270+00:00",
+          "ccu": 1682,
+          "visits": 186760
+        }
+      ],
+      "latest_ccu": 1682,
+      "latest_visits": 186760,
+      "last_seen": "2026-12-20T17:57:24.453270+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null

@@ -8296,6 +8296,29 @@
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null
+    },
+    "10781739224": {
+      "name": "\ud83c\udf84[UPDATE 2] Record Shop Tycoon | Sell Albums!",
+      "universeId": "10781739224",
+      "rootPlaceId": 127135337719859,
+      "description": "\ud83c\udfb5 Welcome to Record Shop Tycoon! \ud83d\udcbf\n\nBuild your own record shop and become the ultimate music collector!\n\n\ud83d\udcc0 COLLECT \u2014 Discover hundreds of albums across Rock, Metal, Pop, Hip-Hop, Jazz and more! Open crates, find rare pressings and complete artist discographies.\n\n\ud83c\udfea BUILD \u2014 Design your dream record shop! Customize shelves, furniture, walls, floors and storefronts.\n\n\ud83d\udcb0 MANAGE \u2014 Welcome customers, sell",
+      "genre": "All",
+      "created": "2026-12-06T06:33:44.21Z",
+      "creatorName": "BricksKing's Studio",
+      "creatorType": "Group",
+      "history": [
+        {
+          "t": "2026-12-21T00:45:11.600522+00:00",
+          "ccu": 1282,
+          "visits": 145977
+        }
+      ],
+      "latest_ccu": 1282,
+      "latest_visits": 145977,
+      "last_seen": "2026-12-21T00:45:11.600522+00:00",
+      "trend_score": null,
+      "trend_label": "insufficient_data",
+      "growth_ratio": null
     }
   }
 }

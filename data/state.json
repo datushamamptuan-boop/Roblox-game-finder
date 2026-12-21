@@ -8311,11 +8311,16 @@
           "t": "2026-12-21T00:45:11.600522+00:00",
           "ccu": 1282,
           "visits": 145977
+        },
+        {
+          "t": "2026-12-21T07:04:09.557936+00:00",
+          "ccu": 1343,
+          "visits": 178241
         }
       ],
-      "latest_ccu": 1282,
-      "latest_visits": 145977,
-      "last_seen": "2026-12-21T00:45:11.600522+00:00",
+      "latest_ccu": 1343,
+      "latest_visits": 178241,
+      "last_seen": "2026-12-21T07:04:09.557936+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null

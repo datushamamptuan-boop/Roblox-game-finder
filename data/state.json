@@ -8349,11 +8349,39 @@
           "t": "2026-12-22T23:55:01.993351+00:00",
           "ccu": 849,
           "visits": 150751
+        },
+        {
+          "t": "2026-12-23T05:43:14.177274+00:00",
+          "ccu": 767,
+          "visits": 164015
         }
       ],
-      "latest_ccu": 849,
-      "latest_visits": 150751,
-      "last_seen": "2026-12-22T23:55:01.993351+00:00",
+      "latest_ccu": 767,
+      "latest_visits": 164015,
+      "last_seen": "2026-12-23T05:43:14.177274+00:00",
+      "trend_score": 100,
+      "trend_label": "strong_upward",
+      "growth_ratio": 1.43
+    },
+    "10782974724": {
+      "name": "Eat the Universe Incremental \u2b50",
+      "universeId": "10782974724",
+      "rootPlaceId": 98471732636220,
+      "description": "Grow from a speck of dust into a black hole that eats the whole universe\n\ud83c\udf0c\nGrab dust, junk, asteroids, moons, planets, stars, galaxies\u2026 all the way up to the whole universe. Every bite makes you bigger, and bigger Goop can eat bigger things.\n\ud83e\udd91 Stretch your tendrils and pull in anything in reach!\n\ud83d\udd25 Chain bites into combos for huge Dust!\n\ud83c\udf33 Grow a giant upgrade web: longer tendrils, faster swimming, ",
+      "genre": "All",
+      "created": "2026-12-09T14:11:54.567Z",
+      "creatorName": "space-Blob",
+      "creatorType": "Group",
+      "history": [
+        {
+          "t": "2026-12-23T05:43:14.177274+00:00",
+          "ccu": 279,
+          "visits": 130490
+        }
+      ],
+      "latest_ccu": 279,
+      "latest_visits": 130490,
+      "last_seen": "2026-12-23T05:43:14.177274+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null

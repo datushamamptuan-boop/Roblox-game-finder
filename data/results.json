@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T23:55:01.993351+00:00",
-  "count": 154,
+  "generated_at": "2026-12-23T05:43:14.177274+00:00",
+  "count": 155,
   "games": [
     {
       "name": "\ud83d\udd25HELL\ud83d\udd25Mog or Die ",
@@ -1032,6 +1032,44 @@
       "trend_score": 100,
       "trend_label": "strong_upward",
       "growth_ratio": 1.69
+    },
+    {
+      "name": "Decide Who Lives [Story]",
+      "universeId": "10785800116",
+      "rootPlaceId": 102444267632811,
+      "description": "[\ud83d\udc80] Decide Who Lives\n\n\ud83d\udce0 It's your first day as the Grim Reaper. You get a desk, a fax machine and a boss named Fate.\n\n\ud83d\udcdc Every morning his letter sits on top of the day's files. Read each person's life, mark them LIVE or DIE, and fax the pages upstairs. The letter says how many have to die, but it doesn't always say who.\n\n\ud83d\udcf0 After your shift you ride the elevator up and explain yourself to Fate. The",
+      "genre": "All",
+      "created": "2026-12-12T14:47:27.694Z",
+      "creatorName": "The Woods Company",
+      "creatorType": "Group",
+      "history": [
+        {
+          "t": "2026-12-22T11:50:25.564737+00:00",
+          "ccu": 369,
+          "visits": 117694
+        },
+        {
+          "t": "2026-12-22T19:04:25.928391+00:00",
+          "ccu": 758,
+          "visits": 133469
+        },
+        {
+          "t": "2026-12-22T23:55:01.993351+00:00",
+          "ccu": 849,
+          "visits": 150751
+        },
+        {
+          "t": "2026-12-23T05:43:14.177274+00:00",
+          "ccu": 767,
+          "visits": 164015
+        }
+      ],
+      "latest_ccu": 767,
+      "latest_visits": 164015,
+      "last_seen": "2026-12-23T05:43:14.177274+00:00",
+      "trend_score": 100,
+      "trend_label": "strong_upward",
+      "growth_ratio": 1.43
     },
     {
       "name": "Survive a Psycho",
@@ -8328,34 +8366,24 @@
       "growth_ratio": null
     },
     {
-      "name": "Decide Who Lives [Story]",
-      "universeId": "10785800116",
-      "rootPlaceId": 102444267632811,
-      "description": "[\ud83d\udc80] Decide Who Lives\n\n\ud83d\udce0 It's your first day as the Grim Reaper. You get a desk, a fax machine and a boss named Fate.\n\n\ud83d\udcdc Every morning his letter sits on top of the day's files. Read each person's life, mark them LIVE or DIE, and fax the pages upstairs. The letter says how many have to die, but it doesn't always say who.\n\n\ud83d\udcf0 After your shift you ride the elevator up and explain yourself to Fate. The",
+      "name": "Eat the Universe Incremental \u2b50",
+      "universeId": "10782974724",
+      "rootPlaceId": 98471732636220,
+      "description": "Grow from a speck of dust into a black hole that eats the whole universe\n\ud83c\udf0c\nGrab dust, junk, asteroids, moons, planets, stars, galaxies\u2026 all the way up to the whole universe. Every bite makes you bigger, and bigger Goop can eat bigger things.\n\ud83e\udd91 Stretch your tendrils and pull in anything in reach!\n\ud83d\udd25 Chain bites into combos for huge Dust!\n\ud83c\udf33 Grow a giant upgrade web: longer tendrils, faster swimming, ",
       "genre": "All",
-      "created": "2026-12-12T14:47:27.694Z",
-      "creatorName": "The Woods Company",
+      "created": "2026-12-09T14:11:54.567Z",
+      "creatorName": "space-Blob",
       "creatorType": "Group",
       "history": [
         {
-          "t": "2026-12-22T11:50:25.564737+00:00",
-          "ccu": 369,
-          "visits": 117694
-        },
-        {
-          "t": "2026-12-22T19:04:25.928391+00:00",
-          "ccu": 758,
-          "visits": 133469
-        },
-        {
-          "t": "2026-12-22T23:55:01.993351+00:00",
-          "ccu": 849,
-          "visits": 150751
+          "t": "2026-12-23T05:43:14.177274+00:00",
+          "ccu": 279,
+          "visits": 130490
         }
       ],
-      "latest_ccu": 849,
-      "latest_visits": 150751,
-      "last_seen": "2026-12-22T23:55:01.993351+00:00",
+      "latest_ccu": 279,
+      "latest_visits": 130490,
+      "last_seen": "2026-12-23T05:43:14.177274+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null

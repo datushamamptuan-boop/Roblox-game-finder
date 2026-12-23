@@ -8354,14 +8354,19 @@
           "t": "2026-12-23T05:43:14.177274+00:00",
           "ccu": 767,
           "visits": 164015
+        },
+        {
+          "t": "2026-12-23T13:31:11.454762+00:00",
+          "ccu": 578,
+          "visits": 178572
         }
       ],
-      "latest_ccu": 767,
-      "latest_visits": 164015,
-      "last_seen": "2026-12-23T05:43:14.177274+00:00",
-      "trend_score": 100,
+      "latest_ccu": 578,
+      "latest_visits": 178572,
+      "last_seen": "2026-12-23T13:31:11.454762+00:00",
+      "trend_score": 94.1,
       "trend_label": "strong_upward",
-      "growth_ratio": 1.43
+      "growth_ratio": 1.3
     },
     "10782974724": {
       "name": "Eat the Universe Incremental \u2b50",
@@ -8377,11 +8382,16 @@
           "t": "2026-12-23T05:43:14.177274+00:00",
           "ccu": 279,
           "visits": 130490
+        },
+        {
+          "t": "2026-12-23T13:31:11.454762+00:00",
+          "ccu": 451,
+          "visits": 138480
         }
       ],
-      "latest_ccu": 279,
-      "latest_visits": 130490,
-      "last_seen": "2026-12-23T05:43:14.177274+00:00",
+      "latest_ccu": 451,
+      "latest_visits": 138480,
+      "last_seen": "2026-12-23T13:31:11.454762+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null

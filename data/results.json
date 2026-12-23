@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:31:11.454762+00:00",
+  "generated_at": "2026-12-23T19:43:25.684442+00:00",
   "count": 155,
   "games": [
     {
@@ -1034,6 +1034,54 @@
       "growth_ratio": 1.69
     },
     {
+      "name": "Decide Who Lives [Story]",
+      "universeId": "10785800116",
+      "rootPlaceId": 102444267632811,
+      "description": "[\ud83d\udc80] Decide Who Lives\n\n\ud83d\udce0 It's your first day as the Grim Reaper. You get a desk, a fax machine and a boss named Fate.\n\n\ud83d\udcdc Every morning his letter sits on top of the day's files. Read each person's life, mark them LIVE or DIE, and fax the pages upstairs. The letter says how many have to die, but it doesn't always say who.\n\n\ud83d\udcf0 After your shift you ride the elevator up and explain yourself to Fate. The",
+      "genre": "All",
+      "created": "2026-12-12T14:47:27.694Z",
+      "creatorName": "The Woods Company",
+      "creatorType": "Group",
+      "history": [
+        {
+          "t": "2026-12-22T11:50:25.564737+00:00",
+          "ccu": 369,
+          "visits": 117694
+        },
+        {
+          "t": "2026-12-22T19:04:25.928391+00:00",
+          "ccu": 758,
+          "visits": 133469
+        },
+        {
+          "t": "2026-12-22T23:55:01.993351+00:00",
+          "ccu": 849,
+          "visits": 150751
+        },
+        {
+          "t": "2026-12-23T05:43:14.177274+00:00",
+          "ccu": 767,
+          "visits": 164015
+        },
+        {
+          "t": "2026-12-23T13:31:11.454762+00:00",
+          "ccu": 578,
+          "visits": 178572
+        },
+        {
+          "t": "2026-12-23T19:43:25.684442+00:00",
+          "ccu": 1149,
+          "visits": 196628
+        }
+      ],
+      "latest_ccu": 1149,
+      "latest_visits": 196628,
+      "last_seen": "2026-12-23T19:43:25.684442+00:00",
+      "trend_score": 100,
+      "trend_label": "strong_upward",
+      "growth_ratio": 1.26
+    },
+    {
       "name": "Survive a Psycho",
       "universeId": "10773259496",
       "rootPlaceId": 90249274732038,
@@ -1663,49 +1711,6 @@
       "trend_score": 94.6,
       "trend_label": "strong_upward",
       "growth_ratio": 1.11
-    },
-    {
-      "name": "Decide Who Lives [Story]",
-      "universeId": "10785800116",
-      "rootPlaceId": 102444267632811,
-      "description": "[\ud83d\udc80] Decide Who Lives\n\n\ud83d\udce0 It's your first day as the Grim Reaper. You get a desk, a fax machine and a boss named Fate.\n\n\ud83d\udcdc Every morning his letter sits on top of the day's files. Read each person's life, mark them LIVE or DIE, and fax the pages upstairs. The letter says how many have to die, but it doesn't always say who.\n\n\ud83d\udcf0 After your shift you ride the elevator up and explain yourself to Fate. The",
-      "genre": "All",
-      "created": "2026-12-12T14:47:27.694Z",
-      "creatorName": "The Woods Company",
-      "creatorType": "Group",
-      "history": [
-        {
-          "t": "2026-12-22T11:50:25.564737+00:00",
-          "ccu": 369,
-          "visits": 117694
-        },
-        {
-          "t": "2026-12-22T19:04:25.928391+00:00",
-          "ccu": 758,
-          "visits": 133469
-        },
-        {
-          "t": "2026-12-22T23:55:01.993351+00:00",
-          "ccu": 849,
-          "visits": 150751
-        },
-        {
-          "t": "2026-12-23T05:43:14.177274+00:00",
-          "ccu": 767,
-          "visits": 164015
-        },
-        {
-          "t": "2026-12-23T13:31:11.454762+00:00",
-          "ccu": 578,
-          "visits": 178572
-        }
-      ],
-      "latest_ccu": 578,
-      "latest_visits": 178572,
-      "last_seen": "2026-12-23T13:31:11.454762+00:00",
-      "trend_score": 94.1,
-      "trend_label": "strong_upward",
-      "growth_ratio": 1.3
     },
     {
       "name": "Zee [TEMP!]",

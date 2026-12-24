@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T06:26:06.893109+00:00",
-  "count": 155,
+  "generated_at": "2026-12-24T14:22:58.755487+00:00",
+  "count": 156,
   "games": [
     {
       "name": "\ud83d\udd25HELL\ud83d\udd25Mog or Die ",
@@ -8399,6 +8399,29 @@
       "latest_ccu": 451,
       "latest_visits": 138480,
       "last_seen": "2026-12-23T13:31:11.454762+00:00",
+      "trend_score": null,
+      "trend_label": "insufficient_data",
+      "growth_ratio": null
+    },
+    {
+      "name": "Kaiju Impact: Godzilla x Kong Titan Brawler",
+      "universeId": "10792666023",
+      "rootPlaceId": 98078100735527,
+      "description": "\u26a0\ufe0f PAID EARLY ACCESS (BETA) - Free-to-play full release in mid-January!\n\n\ud83e\udd96 Play as Monsterverse Titans!\n\u2694\ufe0f Battle players across massive destructible cities\n\u26a1 Unlock new Titans, abilities, and upgrades as you level up\n\ud83d\udd04 Frequent updates, new monsters, and balance changes leading into launch\n\n\ud83d\udcbe Early Access progress carries over to full release!\n\ud83d\udc4d Like & Favorite the game for upcoming updates!\n\nMon",
+      "genre": "All",
+      "created": "2026-12-22T08:54:50.239Z",
+      "creatorName": "Kaiju Impact",
+      "creatorType": "Group",
+      "history": [
+        {
+          "t": "2026-12-24T14:22:58.755487+00:00",
+          "ccu": 1768,
+          "visits": 101334
+        }
+      ],
+      "latest_ccu": 1768,
+      "latest_visits": 101334,
+      "last_seen": "2026-12-24T14:22:58.755487+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null

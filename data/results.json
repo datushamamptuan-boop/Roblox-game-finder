@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T20:16:00.049923+00:00",
+  "generated_at": "2026-12-25T00:24:04.617205+00:00",
   "count": 156,
   "games": [
     {
@@ -8422,11 +8422,16 @@
           "t": "2026-12-24T20:16:00.049923+00:00",
           "ccu": 2932,
           "visits": 147179
+        },
+        {
+          "t": "2026-12-25T00:24:04.617205+00:00",
+          "ccu": 2293,
+          "visits": 182629
         }
       ],
-      "latest_ccu": 2932,
-      "latest_visits": 147179,
-      "last_seen": "2026-12-24T20:16:00.049923+00:00",
+      "latest_ccu": 2293,
+      "latest_visits": 182629,
+      "last_seen": "2026-12-25T00:24:04.617205+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null

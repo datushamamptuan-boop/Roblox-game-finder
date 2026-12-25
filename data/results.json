@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T14:41:13.307148+00:00",
-  "count": 156,
+  "generated_at": "2026-12-25T20:14:32.721565+00:00",
+  "count": 158,
   "games": [
     {
       "name": "\ud83d\udd25HELL\ud83d\udd25Mog or Die ",
@@ -8432,6 +8432,52 @@
       "latest_ccu": 2293,
       "latest_visits": 182629,
       "last_seen": "2026-12-25T00:24:04.617205+00:00",
+      "trend_score": null,
+      "trend_label": "insufficient_data",
+      "growth_ratio": null
+    },
+    {
+      "name": "Phonk Chess",
+      "universeId": "10786884968",
+      "rootPlaceId": 98440368952605,
+      "description": "HE SACRIFICES\u2026 THE ROOK! \u265f\ufe0f\ud83d\udd25\n\nEvery brilliant move deserves an edit.\n\nDrop a devastating fork, sacrifice your rook, or deliver a brutal checkmate as the beat drops and the board transforms into a cinematic phonk edit.\n\n\u26a1 Quick Play \u2013 Jump straight into the action.\n\u2694\ufe0f Challenge Friends \u2013 Settle the rivalry on the board.\n\ud83c\udfb5 Phonk Edits \u2013 Turn your smartest plays into viral-worthy moments.\n\ud83d\udc51 Checkmate",
+      "genre": "All",
+      "created": "2026-12-13T16:31:59.923Z",
+      "creatorName": "tonman111",
+      "creatorType": "User",
+      "history": [
+        {
+          "t": "2026-12-25T20:14:32.721565+00:00",
+          "ccu": 1851,
+          "visits": 196770
+        }
+      ],
+      "latest_ccu": 1851,
+      "latest_visits": 196770,
+      "last_seen": "2026-12-25T20:14:32.721565+00:00",
+      "trend_score": null,
+      "trend_label": "insufficient_data",
+      "growth_ratio": null
+    },
+    {
+      "name": "UNWANTED AFFECTION",
+      "universeId": "10780498887",
+      "rootPlaceId": 72898307519806,
+      "description": "Someone among you isn't who they seem.",
+      "genre": "All",
+      "created": "2026-12-02T15:45:02.169Z",
+      "creatorName": "lynfell",
+      "creatorType": "Group",
+      "history": [
+        {
+          "t": "2026-12-25T20:14:32.721565+00:00",
+          "ccu": 1133,
+          "visits": 181228
+        }
+      ],
+      "latest_ccu": 1133,
+      "latest_visits": 181228,
+      "last_seen": "2026-12-25T20:14:32.721565+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null

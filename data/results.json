@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T00:17:24.866781+00:00",
-  "count": 158,
+  "generated_at": "2026-12-26T06:17:56.821434+00:00",
+  "count": 159,
   "games": [
     {
       "name": "\ud83d\udd25HELL\ud83d\udd25Mog or Die ",
@@ -8483,6 +8483,29 @@
       "latest_ccu": 1395,
       "latest_visits": 194680,
       "last_seen": "2026-12-26T00:17:24.866781+00:00",
+      "trend_score": null,
+      "trend_label": "insufficient_data",
+      "growth_ratio": null
+    },
+    {
+      "name": "\u265f\ufe0f Chess with Levy Rozman!",
+      "universeId": "10784637877",
+      "rootPlaceId": 120461142455964,
+      "description": "Play chess against Levy Rozman. He rates every move you make, like a game review: Brilliant, Best, Mistake, Blunder. Play well and he's your biggest fan. Hang a piece and he gets even. He'll laser it off the board, grab it or eat it, and that uses up his turn.\n\nBlunder too many times in one game and he stops being friendly. And once in a while, someone else shows up to play you instead.\n\nOnce you ",
+      "genre": "All",
+      "created": "2026-12-11T07:40:26.259Z",
+      "creatorName": "kelpbuh",
+      "creatorType": "User",
+      "history": [
+        {
+          "t": "2026-12-26T06:17:56.821434+00:00",
+          "ccu": 846,
+          "visits": 166302
+        }
+      ],
+      "latest_ccu": 846,
+      "latest_visits": 166302,
+      "last_seen": "2026-12-26T06:17:56.821434+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null

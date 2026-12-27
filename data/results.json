@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T08:35:31.659148+00:00",
-  "count": 159,
+  "generated_at": "2026-12-27T15:40:02.712346+00:00",
+  "count": 161,
   "games": [
     {
       "name": "\ud83d\udd25HELL\ud83d\udd25Mog or Die ",
@@ -8506,6 +8506,52 @@
       "latest_ccu": 846,
       "latest_visits": 166302,
       "last_seen": "2026-12-26T06:17:56.821434+00:00",
+      "trend_score": null,
+      "trend_label": "insufficient_data",
+      "growth_ratio": null
+    },
+    {
+      "name": "Cave Diving Together",
+      "universeId": "10774871769",
+      "rootPlaceId": 82285638315213,
+      "description": "\ud83d\udd77\ufe0f Co-op cave diving horror for 1 to 4 players. Go down, mine gems, defeat the boss\n\n\u26cf\ufe0f Mine gold, diamonds, emeralds and rubies\n\ud83c\udf92 Sell your loot and buy better gear\n\ud83d\udc79 You never know which monster is waiting for you\n\ud83e\udd1d Help your friends up when they go down\n\ud83e\uddd7 Climb ropes, swim through flooded tunnels, draw your own map\n\u2744\ufe0f Beat the spider to open The Frozen Deep\n\n\ud83d\udcf1 Phone, tablet, PC and console\n\ud83c\udfa7 Be",
+      "genre": "All",
+      "created": "2026-11-05T22:43:42.415Z",
+      "creatorName": "HungAww",
+      "creatorType": "User",
+      "history": [
+        {
+          "t": "2026-12-27T15:40:02.712346+00:00",
+          "ccu": 429,
+          "visits": 56647
+        }
+      ],
+      "latest_ccu": 429,
+      "latest_visits": 56647,
+      "last_seen": "2026-12-27T15:40:02.712346+00:00",
+      "trend_score": null,
+      "trend_label": "insufficient_data",
+      "growth_ratio": null
+    },
+    {
+      "name": "[\ud83c\udf84 XMAS] The Maze Runner: Enclosed",
+      "universeId": "10774635456",
+      "rootPlaceId": 136327539041712,
+      "description": "# ENCLOSED\n\nInspired by the world of The Maze Runner, ENCLOSED brings you into a mysterious world filled with secrets, dangers, and endless possibilities.\n\nExplore a massive, ever-changing Maze, discover hidden passages, abandoned laboratories, underground facilities, and forgotten places. Return to the Glade before nightfall, when the Gates close and terrifying creatures known as Grievers begin t",
+      "genre": "All",
+      "created": "2026-11-04T10:19:07.61Z",
+      "creatorName": "zHUNT3Rz",
+      "creatorType": "User",
+      "history": [
+        {
+          "t": "2026-12-27T15:40:02.712346+00:00",
+          "ccu": 736,
+          "visits": 171463
+        }
+      ],
+      "latest_ccu": 736,
+      "latest_visits": 171463,
+      "last_seen": "2026-12-27T15:40:02.712346+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null

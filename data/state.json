@@ -8527,11 +8527,16 @@
           "t": "2026-12-27T20:06:09.319923+00:00",
           "ccu": 867,
           "visits": 65207
+        },
+        {
+          "t": "2026-12-28T00:02:59.455878+00:00",
+          "ccu": 1278,
+          "visits": 77603
         }
       ],
-      "latest_ccu": 867,
-      "latest_visits": 65207,
-      "last_seen": "2026-12-27T20:06:09.319923+00:00",
+      "latest_ccu": 1278,
+      "latest_visits": 77603,
+      "last_seen": "2026-12-28T00:02:59.455878+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null
@@ -8555,11 +8560,16 @@
           "t": "2026-12-27T20:06:09.319923+00:00",
           "ccu": 1198,
           "visits": 183830
+        },
+        {
+          "t": "2026-12-28T00:02:59.455878+00:00",
+          "ccu": 1359,
+          "visits": 198046
         }
       ],
-      "latest_ccu": 1198,
-      "latest_visits": 183830,
-      "last_seen": "2026-12-27T20:06:09.319923+00:00",
+      "latest_ccu": 1359,
+      "latest_visits": 198046,
+      "last_seen": "2026-12-28T00:02:59.455878+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T00:02:59.455878+00:00",
+  "generated_at": "2026-12-28T07:00:04.841339+00:00",
   "count": 161,
   "games": [
     {
@@ -1080,6 +1080,44 @@
       "trend_score": 100,
       "trend_label": "strong_upward",
       "growth_ratio": 1.26
+    },
+    {
+      "name": "Cave Diving Together",
+      "universeId": "10774871769",
+      "rootPlaceId": 82285638315213,
+      "description": "\ud83d\udd77\ufe0f Co-op cave diving horror for 1 to 4 players. Go down, mine gems, defeat the boss\n\n\u26cf\ufe0f Mine gold, diamonds, emeralds and rubies\n\ud83c\udf92 Sell your loot and buy better gear\n\ud83d\udc79 You never know which monster is waiting for you\n\ud83e\udd1d Help your friends up when they go down\n\ud83e\uddd7 Climb ropes, swim through flooded tunnels, draw your own map\n\u2744\ufe0f Beat the spider to open The Frozen Deep\n\n\ud83d\udcf1 Phone, tablet, PC and console\n\ud83c\udfa7 Be",
+      "genre": "All",
+      "created": "2026-11-05T22:43:42.415Z",
+      "creatorName": "HungAww",
+      "creatorType": "User",
+      "history": [
+        {
+          "t": "2026-12-27T15:40:02.712346+00:00",
+          "ccu": 429,
+          "visits": 56647
+        },
+        {
+          "t": "2026-12-27T20:06:09.319923+00:00",
+          "ccu": 867,
+          "visits": 65207
+        },
+        {
+          "t": "2026-12-28T00:02:59.455878+00:00",
+          "ccu": 1278,
+          "visits": 77603
+        },
+        {
+          "t": "2026-12-28T07:00:04.841339+00:00",
+          "ccu": 2050,
+          "visits": 122342
+        }
+      ],
+      "latest_ccu": 2050,
+      "latest_visits": 122342,
+      "last_seen": "2026-12-28T07:00:04.841339+00:00",
+      "trend_score": 100,
+      "trend_label": "strong_upward",
+      "growth_ratio": 2.57
     },
     {
       "name": "Survive a Psycho",
@@ -8506,39 +8544,6 @@
       "latest_ccu": 846,
       "latest_visits": 166302,
       "last_seen": "2026-12-26T06:17:56.821434+00:00",
-      "trend_score": null,
-      "trend_label": "insufficient_data",
-      "growth_ratio": null
-    },
-    {
-      "name": "Cave Diving Together",
-      "universeId": "10774871769",
-      "rootPlaceId": 82285638315213,
-      "description": "\ud83d\udd77\ufe0f Co-op cave diving horror for 1 to 4 players. Go down, mine gems, defeat the boss\n\n\u26cf\ufe0f Mine gold, diamonds, emeralds and rubies\n\ud83c\udf92 Sell your loot and buy better gear\n\ud83d\udc79 You never know which monster is waiting for you\n\ud83e\udd1d Help your friends up when they go down\n\ud83e\uddd7 Climb ropes, swim through flooded tunnels, draw your own map\n\u2744\ufe0f Beat the spider to open The Frozen Deep\n\n\ud83d\udcf1 Phone, tablet, PC and console\n\ud83c\udfa7 Be",
-      "genre": "All",
-      "created": "2026-11-05T22:43:42.415Z",
-      "creatorName": "HungAww",
-      "creatorType": "User",
-      "history": [
-        {
-          "t": "2026-12-27T15:40:02.712346+00:00",
-          "ccu": 429,
-          "visits": 56647
-        },
-        {
-          "t": "2026-12-27T20:06:09.319923+00:00",
-          "ccu": 867,
-          "visits": 65207
-        },
-        {
-          "t": "2026-12-28T00:02:59.455878+00:00",
-          "ccu": 1278,
-          "visits": 77603
-        }
-      ],
-      "latest_ccu": 1278,
-      "latest_visits": 77603,
-      "last_seen": "2026-12-28T00:02:59.455878+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null

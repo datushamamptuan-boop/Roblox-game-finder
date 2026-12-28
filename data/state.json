@@ -8532,14 +8532,19 @@
           "t": "2026-12-28T00:02:59.455878+00:00",
           "ccu": 1278,
           "visits": 77603
+        },
+        {
+          "t": "2026-12-28T07:00:04.841339+00:00",
+          "ccu": 2050,
+          "visits": 122342
         }
       ],
-      "latest_ccu": 1278,
-      "latest_visits": 77603,
-      "last_seen": "2026-12-28T00:02:59.455878+00:00",
-      "trend_score": null,
-      "trend_label": "insufficient_data",
-      "growth_ratio": null
+      "latest_ccu": 2050,
+      "latest_visits": 122342,
+      "last_seen": "2026-12-28T07:00:04.841339+00:00",
+      "trend_score": 100,
+      "trend_label": "strong_upward",
+      "growth_ratio": 2.57
     },
     "10774635456": {
       "name": "[\ud83c\udf84 XMAS] The Maze Runner: Enclosed",

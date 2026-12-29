@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T01:18:11.029591+00:00",
-  "count": 161,
+  "generated_at": "2026-12-29T08:29:57.657039+00:00",
+  "count": 162,
   "games": [
     {
       "name": "\ud83d\udd25HELL\ud83d\udd25Mog or Die ",
@@ -8587,6 +8587,29 @@
       "latest_ccu": 1359,
       "latest_visits": 198046,
       "last_seen": "2026-12-28T00:02:59.455878+00:00",
+      "trend_score": null,
+      "trend_label": "insufficient_data",
+      "growth_ratio": null
+    },
+    {
+      "name": "Match His Tempo \ud83c\udfb7",
+      "universeId": "10792671340",
+      "rootPlaceId": 111601589237975,
+      "description": "Match His Tempo is a jazz band rhythm game with the meanest conductor ever. Hit your notes, match his tempo, and duck when he throws a chair.\n\n\ud83c\udfba Take a seat on trumpet, trombone, sax, piano or drums\n\ud83e\udd41 Play songs you already know, like Ode to Joy and In the Hall of the Mountain King\n\ud83e\ude91 Rush or drag, and a chair is coming your way\n\ud83d\udc40 He walks the rows. Don't slip when he's near you. \n\ud83c\udf1f One player gets",
+      "genre": "All",
+      "created": "2026-12-22T09:22:53.691Z",
+      "creatorName": "Blending In",
+      "creatorType": "Group",
+      "history": [
+        {
+          "t": "2026-12-29T08:29:57.657039+00:00",
+          "ccu": 1298,
+          "visits": 97161
+        }
+      ],
+      "latest_ccu": 1298,
+      "latest_visits": 97161,
+      "last_seen": "2026-12-29T08:29:57.657039+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null

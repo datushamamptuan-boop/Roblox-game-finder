@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T17:41:00.789259+00:00",
+  "generated_at": "2026-12-29T01:18:11.029591+00:00",
   "count": 161,
   "games": [
     {
@@ -1115,14 +1115,19 @@
           "t": "2026-12-28T17:41:00.789259+00:00",
           "ccu": 1422,
           "visits": 163894
+        },
+        {
+          "t": "2026-12-29T01:18:11.029591+00:00",
+          "ccu": 1803,
+          "visits": 195038
         }
       ],
-      "latest_ccu": 1422,
-      "latest_visits": 163894,
-      "last_seen": "2026-12-28T17:41:00.789259+00:00",
+      "latest_ccu": 1803,
+      "latest_visits": 195038,
+      "last_seen": "2026-12-29T01:18:11.029591+00:00",
       "trend_score": 100,
       "trend_label": "strong_upward",
-      "growth_ratio": 2.44
+      "growth_ratio": 2.05
     },
     {
       "name": "Survive a Psycho",

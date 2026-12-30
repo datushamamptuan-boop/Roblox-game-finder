@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T03:02:56.762286+00:00",
-  "count": 162,
+  "generated_at": "2026-12-30T10:58:08.893685+00:00",
+  "count": 164,
   "games": [
     {
       "name": "\ud83d\udd25HELL\ud83d\udd25Mog or Die ",
@@ -8615,6 +8615,52 @@
       "latest_ccu": 1710,
       "latest_visits": 137702,
       "last_seen": "2026-12-29T16:48:11.597769+00:00",
+      "trend_score": null,
+      "trend_label": "insufficient_data",
+      "growth_ratio": null
+    },
+    {
+      "name": "Globely [Geography Krillion] \ud83c\udf0d",
+      "universeId": "10780509454",
+      "rootPlaceId": 134579857417786,
+      "description": "\ud83c\udf0d GLOBELY - Guess the Rarest Answer!\n\nName a country, a capital, a flag, a river... but don't say what everyone else says. The rarer your answer, the better your ride: walk, bike, car, plane, UFO... and if nobody else on Earth would think of it, you summon the secret ??? MOTHERSHIP.\n\nHOW TO PLAY\n- Answer geography prompts against the clock\n- Common answers walk, rare answers fly\n- Find the one-in-",
+      "genre": "All",
+      "created": "2026-12-02T16:44:57.934Z",
+      "creatorName": "cool central games center of epicness 33",
+      "creatorType": "Group",
+      "history": [
+        {
+          "t": "2026-12-30T10:58:08.893685+00:00",
+          "ccu": 352,
+          "visits": 139382
+        }
+      ],
+      "latest_ccu": 352,
+      "latest_visits": 139382,
+      "last_seen": "2026-12-30T10:58:08.893685+00:00",
+      "trend_score": null,
+      "trend_label": "insufficient_data",
+      "growth_ratio": null
+    },
+    {
+      "name": "T-DAY",
+      "universeId": "10792487277",
+      "rootPlaceId": 108086962913941,
+      "description": "baby turtle simulator\n[UPDATE 1.2 OUT!!!]\n\"embark on a great crusade. the eyes of the world are upon you\"\ndig your way up and run to the shores! fight for your right to live.\n\n(Game is still in early development. Expect bugs and changes!)\n",
+      "genre": "All",
+      "created": "2026-12-22T01:46:56.438Z",
+      "creatorName": "glonklord",
+      "creatorType": "User",
+      "history": [
+        {
+          "t": "2026-12-30T10:58:08.893685+00:00",
+          "ccu": 229,
+          "visits": 101683
+        }
+      ],
+      "latest_ccu": 229,
+      "latest_visits": 101683,
+      "last_seen": "2026-12-30T10:58:08.893685+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null

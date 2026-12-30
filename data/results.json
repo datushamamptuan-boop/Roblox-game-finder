@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T10:58:08.893685+00:00",
+  "generated_at": "2026-12-30T18:23:58.386857+00:00",
   "count": 164,
   "games": [
     {
@@ -8633,11 +8633,16 @@
           "t": "2026-12-30T10:58:08.893685+00:00",
           "ccu": 352,
           "visits": 139382
+        },
+        {
+          "t": "2026-12-30T18:23:58.386857+00:00",
+          "ccu": 619,
+          "visits": 168229
         }
       ],
-      "latest_ccu": 352,
-      "latest_visits": 139382,
-      "last_seen": "2026-12-30T10:58:08.893685+00:00",
+      "latest_ccu": 619,
+      "latest_visits": 168229,
+      "last_seen": "2026-12-30T18:23:58.386857+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null
@@ -8656,11 +8661,16 @@
           "t": "2026-12-30T10:58:08.893685+00:00",
           "ccu": 229,
           "visits": 101683
+        },
+        {
+          "t": "2026-12-30T18:23:58.386857+00:00",
+          "ccu": 825,
+          "visits": 115571
         }
       ],
-      "latest_ccu": 229,
-      "latest_visits": 101683,
-      "last_seen": "2026-12-30T10:58:08.893685+00:00",
+      "latest_ccu": 825,
+      "latest_visits": 115571,
+      "last_seen": "2026-12-30T18:23:58.386857+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null

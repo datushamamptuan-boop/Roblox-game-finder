@@ -8677,6 +8677,52 @@
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null
+    },
+    "10779914293": {
+      "name": "[CHRISTMAS] Path to Jianghu ",
+      "universeId": "10779914293",
+      "rootPlaceId": 111799966844628,
+      "description": "Path to Jianghu is an open-world cultivation RPG where you begin as an ordinary mortal and embark on a journey toward immortality. Train your body, cultivate your Qi, master powerful techniques, explore a vast world, and break through the limits of mortality.\n\nYour path is yours to choose. Your legend is yours to forge.\n\nDevelopment: Created by an independent team of three. We utilize AI-assisted ",
+      "genre": "All",
+      "created": "2026-11-30T01:18:39.774Z",
+      "creatorName": "Seed: Productions",
+      "creatorType": "Group",
+      "history": [
+        {
+          "t": "2026-12-31T21:28:09.332353+00:00",
+          "ccu": 619,
+          "visits": 85040
+        }
+      ],
+      "latest_ccu": 619,
+      "latest_visits": 85040,
+      "last_seen": "2026-12-31T21:28:09.332353+00:00",
+      "trend_score": null,
+      "trend_label": "insufficient_data",
+      "growth_ratio": null
+    },
+    "10793105568": {
+      "name": "On my tempo. [UPD]",
+      "universeId": "10793105568",
+      "rootPlaceId": 109528086955671,
+      "description": "Rushing or dragging?\n\nOn my tempo is a co-op band game. Pick one of 9 instruments, choose your difficulty and play 30 songs together with up to 18 players. Hit your notes, take the solo when it's your turn, and try not to upset the conductor. New updates are coming, so like and favorite to follow along!",
+      "genre": "All",
+      "created": "2026-12-23T01:20:19.419Z",
+      "creatorName": "aiongames",
+      "creatorType": "User",
+      "history": [
+        {
+          "t": "2026-12-31T21:28:09.332353+00:00",
+          "ccu": 1289,
+          "visits": 181886
+        }
+      ],
+      "latest_ccu": 1289,
+      "latest_visits": 181886,
+      "last_seen": "2026-12-31T21:28:09.332353+00:00",
+      "trend_score": null,
+      "trend_label": "insufficient_data",
+      "growth_ratio": null
     }
   }
 }

@@ -8664,11 +8664,16 @@
           "t": "2026-12-30T18:23:58.386857+00:00",
           "ccu": 825,
           "visits": 115571
+        },
+        {
+          "t": "2026-12-31T00:02:29.198124+00:00",
+          "ccu": 1944,
+          "visits": 143203
         }
       ],
-      "latest_ccu": 825,
-      "latest_visits": 115571,
-      "last_seen": "2026-12-30T18:23:58.386857+00:00",
+      "latest_ccu": 1944,
+      "latest_visits": 143203,
+      "last_seen": "2026-12-31T00:02:29.198124+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null

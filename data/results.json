@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T18:06:02.907770+00:00",
-  "count": 166,
+  "generated_at": "2027-01-01T23:54:00.973240+00:00",
+  "count": 167,
   "games": [
     {
       "name": "\ud83d\udd25HELL\ud83d\udd25Mog or Die ",
@@ -8727,6 +8727,29 @@
       "latest_ccu": 1289,
       "latest_visits": 181886,
       "last_seen": "2026-12-31T21:28:09.332353+00:00",
+      "trend_score": null,
+      "trend_label": "insufficient_data",
+      "growth_ratio": null
+    },
+    {
+      "name": "[\ud83d\udde1\ufe0f] Project: Emberfall",
+      "universeId": "10788791332",
+      "rootPlaceId": 97209782262189,
+      "description": "2D dungeon explorer",
+      "genre": "All",
+      "created": "2026-12-16T15:48:40.31Z",
+      "creatorName": "Tha Cool Cats",
+      "creatorType": "Group",
+      "history": [
+        {
+          "t": "2027-01-01T23:54:00.973240+00:00",
+          "ccu": 20007,
+          "visits": 70121
+        }
+      ],
+      "latest_ccu": 20007,
+      "latest_visits": 70121,
+      "last_seen": "2027-01-01T23:54:00.973240+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null

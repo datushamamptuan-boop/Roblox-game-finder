@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T23:54:00.973240+00:00",
-  "count": 167,
+  "generated_at": "2027-01-02T05:45:16.897704+00:00",
+  "count": 168,
   "games": [
     {
       "name": "\ud83d\udd25HELL\ud83d\udd25Mog or Die ",
@@ -8750,6 +8750,29 @@
       "latest_ccu": 20007,
       "latest_visits": 70121,
       "last_seen": "2027-01-01T23:54:00.973240+00:00",
+      "trend_score": null,
+      "trend_label": "insufficient_data",
+      "growth_ratio": null
+    },
+    {
+      "name": "\ud83e\ude90Power a Planet",
+      "universeId": "10792382635",
+      "rootPlaceId": 114074324297927,
+      "description": "Power a Planet is an idle incremental simulator where you start with a hand crank and end up powering the whole universe! \u26a1\n\n\ud83d\udd27 WORK THE MACHINES YOURSELF\nHaul a heavy crank, wipe solar mirrors clean and feed rocks to a black hole. All 10 machines play differently, from a Solar Dish to a Fusion Reactor and the Zero-Point Core.\n\n\ud83c\udf0d LIGHT UP THE WORLD\nFlip the switch and watch your country light up, t",
+      "genre": "All",
+      "created": "2026-12-21T22:58:22.91Z",
+      "creatorName": "thatnicheblueguy",
+      "creatorType": "User",
+      "history": [
+        {
+          "t": "2027-01-02T05:45:16.897704+00:00",
+          "ccu": 1112,
+          "visits": 128190
+        }
+      ],
+      "latest_ccu": 1112,
+      "latest_visits": 128190,
+      "last_seen": "2027-01-02T05:45:16.897704+00:00",
       "trend_score": null,
       "trend_label": "insufficient_data",
       "growth_ratio": null
